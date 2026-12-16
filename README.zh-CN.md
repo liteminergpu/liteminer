@@ -12,7 +12,7 @@
 <a href="#显卡与算力"><img alt="GPUs" src="https://img.shields.io/badge/GPU-NVIDIA%20%7C%20AMD-76b900?logo=nvidia&logoColor=white"></a>
 <a href="#币种算法与开发者费用"><img alt="Coins" src="https://img.shields.io/badge/coins-PRL%20%7C%20QTC-e8a33d"></a>
 <a href="#币种算法与开发者费用"><img alt="Dev fee" src="https://img.shields.io/badge/dev%20fee-2%25-555555"></a>
-<a href="https://www.virustotal.com/gui/file/0aeb66d47a66c5424632c48570a80f2748ade8bbb24558e3ee965833657bb79d"><img alt="VirusTotal" src="https://img.shields.io/badge/VirusTotal-report-394eff?logo=virustotal&logoColor=white"></a>
+<a href="https://www.virustotal.com/gui/file/31a02ad875142c2c85ec7037e749542007066a33e5de52fcc30e9451fd429f4d"><img alt="VirusTotal" src="https://img.shields.io/badge/VirusTotal-report-394eff?logo=virustotal&logoColor=white"></a>
 <a href="#技术支持"><img alt="Support" src="https://img.shields.io/badge/support-lmsupp%40proton.me-6d4aff?logo=protonmail&logoColor=white"></a>
 <a href="https://t.me/liteminergpu"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-%40liteminergpu-26A5E4?logo=telegram&logoColor=white"></a>
 <a href="https://discord.com/users/1572214196995624980"><img alt="Discord" src="https://img.shields.io/badge/Discord-liteminer.support-5865F2?logo=discord&logoColor=white"></a>
@@ -70,9 +70,11 @@ LiteMiner 就是你一直想要的挖矿软件：针对每种显卡架构调校�
 
 ### Windows
 
-1. [下载最新版本](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0-windows-x64-portable.zip)（`LiteMiner-0.8.0-windows-x64-portable.zip`）。
+1. [下载最新版本](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0-windows-x64-portable.zip)（`LiteMiner-0.9.0-windows-x64-portable.zip`）。
 2. 将压缩包解压到任意文件夹。
 3. 运行 **`LiteMiner-GUI.exe`**，接下来设置助手会一步步引导你。
+
+或者只下载 [`LiteMiner-GUI.exe`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-GUI.exe)：同一个桌面应用的单文件版本，无需解压即可运行。
 
 更喜欢终端？在 `start_LiteMiner_pearl.bat` 或 `start_LiteMiner_quantus.bat` 的开头填入你的钱包（如果使用其他矿池，也填入矿池）并运行它，或者直接启动矿工：
 
@@ -84,7 +86,7 @@ LiteMiner.exe -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLE
 或者用一条 PowerShell 命令完成下载、解压和启动：
 
 ```powershell
-irm https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0-windows-x64-portable.zip -OutFile LiteMiner.zip; Expand-Archive LiteMiner.zip .; .\LiteMiner-0.8.0-windows-x64\LiteMiner-GUI.exe
+irm https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0-windows-x64-portable.zip -OutFile LiteMiner.zip; Expand-Archive LiteMiner.zip .; .\LiteMiner-0.9.0-windows-x64\LiteMiner-GUI.exe
 ```
 
 系统要求：Windows 10 或 11（x64）以及最新的显卡驱动。图形界面程序需要 Windows 10 1809 或更高版本；终端矿工（`LiteMiner.exe` 和 `.bat` 文件）可在任何 Windows 10 x64 上运行。
@@ -99,13 +101,13 @@ irm https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner
 Pearl:
 
 ```bash
-curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0-linux-x64-portable.tar.gz | tar -xz && cd LiteMiner-0.8.0-linux-x64 && ./LiteMiner -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
+curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0-linux-x64-portable.tar.gz | tar -xz && cd LiteMiner-0.9.0-linux-x64 && ./LiteMiner -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
 ```
 
 Quantus:
 
 ```bash
-curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0-linux-x64-portable.tar.gz | tar -xz && cd LiteMiner-0.8.0-linux-x64 && ./LiteMiner -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLET -w rig1
+curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0-linux-x64-portable.tar.gz | tar -xz && cd LiteMiner-0.9.0-linux-x64 && ./LiteMiner -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLET -w rig1
 ```
 
 同一文件夹中还有图形界面程序：`./LiteMiner-GUI`。
@@ -114,20 +116,20 @@ curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/Li
 
 ```bash
 # Debian, Ubuntu, Linux Mint, Pop!_OS
-wget https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer_0.8.0_amd64.deb https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer-gui_0.8.0_amd64.deb
-sudo apt install ./liteminer_0.8.0_amd64.deb ./liteminer-gui_0.8.0_amd64.deb
+wget https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer_0.9.0_amd64.deb https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer-gui_0.9.0_amd64.deb
+sudo apt install ./liteminer_0.9.0_amd64.deb ./liteminer-gui_0.9.0_amd64.deb
 ```
 
 ```bash
 # Fedora, RHEL, AlmaLinux, Rocky Linux (openSUSE: sudo zypper install ...)
-sudo dnf install https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer-0.8.0-1.x86_64.rpm https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer-gui-0.8.0-1.x86_64.rpm
+sudo dnf install https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer-0.9.0-1.x86_64.rpm https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer-gui-0.9.0-1.x86_64.rpm
 ```
 
 ```bash
 # Flatpak
-wget https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0.flatpak
+wget https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0.flatpak
 flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
-flatpak install --user ./LiteMiner-0.8.0.flatpak
+flatpak install --user ./LiteMiner-0.9.0.flatpak
 flatpak run org.liteminer.LiteMiner
 ```
 
@@ -146,7 +148,7 @@ flatpak run org.liteminer.LiteMiner
 | 字段 | 值 |
 |---|---|
 | Miner name | `liteminer` (根据 URL 自动填写) |
-| Installation URL | `https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer-0.8.0.tar.gz` |
+| Installation URL | `https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer-0.9.0.tar.gz` |
 | Hash algorithm | `pearlhash` 或 `quantus` |
 | Wallet and worker template | `%WAL%.%WORKER_NAME%` 或 `%WAL%/%WORKER_NAME%` |
 | Pool URL | `stratum+ssl://prl.kryptex.network:8048` (Pearl) 或 `stratum+ssl://qtc.kryptex.network:8049` (Quantus) |
@@ -161,40 +163,41 @@ Docker 需要 Linux 主机（或安装了 Docker Desktop 和 WSL 2 的 Windows�
 
 ```bash
 docker run -d --name liteminer --gpus all --restart unless-stopped -v liteminer-data:/data \
-  liteminer/liteminer:0.8.0 -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
+  liteminer/liteminer:0.9.0 -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
 docker logs -f liteminer
 ```
 
 除了参数，容器也接受环境变量 `LITEMINER_ALGORITHM`、`LITEMINER_POOL`、`LITEMINER_WALLET`、`LITEMINER_WORKER`、`LITEMINER_PASSWORD` 和 `LITEMINER_DEVICES`。请保留 `/data` 卷：其中保存日志和每块 GPU 的调优结果，重启后无需重新调优。`docker stop -t 60 liteminer` 会让每块 GPU 先完成当前工作。
 
-在 GPU 云上，选择 `liteminer/liteminer:0.8.0` 镜像，并在模板的环境变量中设置 `LITEMINER_ALGORITHM`、`LITEMINER_POOL` 和 `LITEMINER_WALLET`。也可以使用任意带 CUDA 的 Ubuntu 镜像（例如 `nvidia/cuda:12.4.1-base-ubuntu22.04`），并把以下内容作为启动脚本（on-start script）：
+在 GPU 云上，选择 `liteminer/liteminer:0.9.0` 镜像，并在模板的环境变量中设置 `LITEMINER_ALGORITHM`、`LITEMINER_POOL` 和 `LITEMINER_WALLET`。也可以使用任意带 CUDA 的 Ubuntu 镜像（例如 `nvidia/cuda:12.4.1-base-ubuntu22.04`），并把以下内容作为启动脚本（on-start script）：
 
 ```bash
 apt-get update && apt-get install -y --no-install-recommends ca-certificates curl
-curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0-linux-x64-portable.tar.gz | tar -xz -C /opt
-cd /opt/LiteMiner-0.8.0-linux-x64 && nohup ./LiteMiner -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLET -w cloud1 > /var/log/liteminer.log 2>&1 &
+curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0-linux-x64-portable.tar.gz | tar -xz -C /opt
+cd /opt/LiteMiner-0.9.0-linux-x64 && nohup ./LiteMiner -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLET -w cloud1 > /var/log/liteminer.log 2>&1 &
 ```
 
 实例中的所有 GPU 都会挖矿。用 `tail -f /var/log/liteminer.log` 查看日志。租用的服务器通常设计为高温运行：如果温度由服务商控制，`--thermal off` 会把温度管理交给它。
 
 ## 下载与校验和
 
-0.8.0 版本的所有文件都在[发布页面](https://github.com/liteminergpu/liteminer/releases/latest)上。要用 `SHA256SUMS.txt` 校验下载的文件，在 Windows 上运行 `certutil -hashfile 文件 SHA256`，在 Linux 上运行 `sha256sum -c --ignore-missing SHA256SUMS.txt`。
+0.9.0 版本的所有文件都在[发布页面](https://github.com/liteminergpu/liteminer/releases/latest)上。要用 `SHA256SUMS.txt` 校验下载的文件，在 Windows 上运行 `certutil -hashfile 文件 SHA256`，在 Linux 上运行 `sha256sum -c --ignore-missing SHA256SUMS.txt`。
 
 | 平台 | 文件 | 大小 | SHA-256 | 检测 |
 |---|---|---:|---|---|
-| Windows x64 | [`LiteMiner-0.8.0-windows-x64-portable.zip`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0-windows-x64-portable.zip) | 88.3 MB | <sub>`0aeb66d47a66c5424632c48570a80f2748ade8bbb24558e3ee965833657bb79d`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/0aeb66d47a66c5424632c48570a80f2748ade8bbb24558e3ee965833657bb79d) |
-| Linux x64 | [`LiteMiner-0.8.0-linux-x64-portable.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0-linux-x64-portable.tar.gz) | 112.3 MB | <sub>`0f4f95195e654230bbdb775d047390b6575f2b454df1207f5b3185d9e7e4c6ee`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/0f4f95195e654230bbdb775d047390b6575f2b454df1207f5b3185d9e7e4c6ee) |
-| HiveOS | [`liteminer-0.8.0.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer-0.8.0.tar.gz) | 32.8 MB | <sub>`b469c4412276786191f56034e7fe9d756cdeda05477df5519b60c6e7c113a918`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/b469c4412276786191f56034e7fe9d756cdeda05477df5519b60c6e7c113a918) |
-| Docker（构建上下文） | [`LiteMiner-0.8.0-docker.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0-docker.tar.gz) | 32.8 MB | <sub>`508275db4b436910e276b030164b7ee560c0adc6e1946a3e80324ac84b9eae24`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/508275db4b436910e276b030164b7ee560c0adc6e1946a3e80324ac84b9eae24) |
-| Debian / Ubuntu | [`liteminer_0.8.0_amd64.deb`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer_0.8.0_amd64.deb) | 32.9 MB | <sub>`f20d9b0792f970a752153d0f9811e932a52f3279ea2746273ad3fda021baa3e2`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/f20d9b0792f970a752153d0f9811e932a52f3279ea2746273ad3fda021baa3e2) |
-| Debian / Ubuntu | [`liteminer-gui_0.8.0_amd64.deb`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer-gui_0.8.0_amd64.deb) | 46.7 MB | <sub>`dd344257d8ee612ae75eaa93d1567166f3ba26217ebe4c1d3ed93df2c6614b04`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/dd344257d8ee612ae75eaa93d1567166f3ba26217ebe4c1d3ed93df2c6614b04) |
-| Fedora / RHEL / openSUSE | [`liteminer-0.8.0-1.x86_64.rpm`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer-0.8.0-1.x86_64.rpm) | 27.5 MB | <sub>`0be38b81e1ca73d1d0689c8a7e6ae1390cf0bb17f863c637d412005a48720f6f`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/0be38b81e1ca73d1d0689c8a7e6ae1390cf0bb17f863c637d412005a48720f6f) |
-| Fedora / RHEL / openSUSE | [`liteminer-gui-0.8.0-1.x86_64.rpm`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer-gui-0.8.0-1.x86_64.rpm) | 32.1 MB | <sub>`b8e4e00818b306f5f7e27dd24f06ec8d3b4ce203f56d689eee7d416f5402c3b5`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/b8e4e00818b306f5f7e27dd24f06ec8d3b4ce203f56d689eee7d416f5402c3b5) |
-| Flatpak（任意发行版） | [`LiteMiner-0.8.0.flatpak`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0.flatpak) | 60.0 MB | <sub>`0b9cd20b2be842c72224e122b30bd4ad6a9619837b2bfa2701ac32deb6780291`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/0b9cd20b2be842c72224e122b30bd4ad6a9619837b2bfa2701ac32deb6780291) |
+| Windows x64 (便携版) | [`LiteMiner-0.9.0-windows-x64-portable.zip`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0-windows-x64-portable.zip) | 119.3 MB | <sub>`31a02ad875142c2c85ec7037e749542007066a33e5de52fcc30e9451fd429f4d`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/31a02ad875142c2c85ec7037e749542007066a33e5de52fcc30e9451fd429f4d) |
+| Windows x64 (仅桌面应用) | [`LiteMiner-GUI.exe`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-GUI.exe) | 132.9 MB | <sub>`29a1c73832be4ea175190ff0ba956e462916b18b695d722b80c48aa89d200fd8`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/29a1c73832be4ea175190ff0ba956e462916b18b695d722b80c48aa89d200fd8) |
+| Linux x64 | [`LiteMiner-0.9.0-linux-x64-portable.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0-linux-x64-portable.tar.gz) | 115.5 MB | <sub>`4c647281a85624239bc105a36e2f67ce7a3d25a4a21130cc1e40fa8c591e9481`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/4c647281a85624239bc105a36e2f67ce7a3d25a4a21130cc1e40fa8c591e9481) |
+| HiveOS | [`liteminer-0.9.0.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer-0.9.0.tar.gz) | 34.0 MB | <sub>`16d3f3c5e5e2dba327ff92c6078ee790787a4989d59f4f00bf91a746ed8f3f60`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/16d3f3c5e5e2dba327ff92c6078ee790787a4989d59f4f00bf91a746ed8f3f60) |
+| Docker（构建上下文） | [`LiteMiner-0.9.0-docker.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0-docker.tar.gz) | 33.9 MB | <sub>`34d4f31d9441921e26ee7b6ea6348ec3b47583797806ba1651cf408978f60799`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/34d4f31d9441921e26ee7b6ea6348ec3b47583797806ba1651cf408978f60799) |
+| Debian / Ubuntu | [`liteminer_0.9.0_amd64.deb`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer_0.9.0_amd64.deb) | 34.1 MB | <sub>`6c12e0d3f88d032d38b12300585fe7dccf8e513da6365f9f2adfefac9627ec65`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/6c12e0d3f88d032d38b12300585fe7dccf8e513da6365f9f2adfefac9627ec65) |
+| Debian / Ubuntu | [`liteminer-gui_0.9.0_amd64.deb`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer-gui_0.9.0_amd64.deb) | 47.6 MB | <sub>`937bfbd69b25531950580a39e5a3729a3e103f5a3dc8664418a45cb9b74819c2`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/937bfbd69b25531950580a39e5a3729a3e103f5a3dc8664418a45cb9b74819c2) |
+| Fedora / RHEL / openSUSE | [`liteminer-0.9.0-1.x86_64.rpm`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer-0.9.0-1.x86_64.rpm) | 28.3 MB | <sub>`d2909ee763f5a889874669c91f6738751320e2061184bef7d8cd05760f31670e`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/d2909ee763f5a889874669c91f6738751320e2061184bef7d8cd05760f31670e) |
+| Fedora / RHEL / openSUSE | [`liteminer-gui-0.9.0-1.x86_64.rpm`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer-gui-0.9.0-1.x86_64.rpm) | 32.7 MB | <sub>`a4df93277cc7ae297557ed9b1bb7d9ca6e9eab39b6845d6002971975cabc63c7`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/a4df93277cc7ae297557ed9b1bb7d9ca6e9eab39b6845d6002971975cabc63c7) |
+| Flatpak（任意发行版） | [`LiteMiner-0.9.0.flatpak`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0.flatpak) | 61.5 MB | <sub>`469b433229803be9dc8078e2d740dc81adc491768b8939ff0a82ddfbb5b082ff`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/469b433229803be9dc8078e2d740dc81adc491768b8939ff0a82ddfbb5b082ff) |
 
 > [!IMPORTANT]
-> 杀毒软件几乎会把所有挖矿软件标记为“潜在有害程序”或“挖矿程序”。这只是一个类别，而不是具体的威胁，所以上面公开列出了 VirusTotal 报告。请只从本页面下载 LiteMiner 并核对校验和。如果 Windows Defender 删除了文件，请把 LiteMiner 文件夹加入它的排除项。
+> 杀毒软件几乎会把所有挖矿软件标记为“潜在有害程序”或“挖矿程序”。这只是一个类别，而不是具体的威胁，所以上面公开列出了 VirusTotal 报告。请只从本页面下载 LiteMiner 并核对校验和。如果 Windows Defender 删除了文件，请把 LiteMiner 文件夹加入它的排除项。 Windows 11 的智能应用控制（Smart App Control）开启时，会阻止没有发布者签名的程序（包括 LiteMiner），且没有“仍要运行”按钮；此时只有关闭该功能后 LiteMiner 才能运行（Windows 安全中心 → 应用和浏览器控制）。
 
 ## 币种、算法与开发者费用
 
@@ -260,8 +263,13 @@ LiteMiner 支持任何兼容该币种 Stratum 协议的矿池，可通过 TLS（
 | `--no-load-pause` | 其他程序重度占用 GPU 时不暂停，而是以最低档继续挖矿；未指定 `--idle-only` 时会启用 `--background` |
 | `--mine-on-battery` | 使用电池供电时也继续挖矿（默认暂停到重新接通电源：电池供电时算力通常低得多） |
 | `--allow-sleep` | 挖矿时允许电脑按空闲计时器进入睡眠（默认 GPU 挖矿期间电脑不睡眠，显示器仍可关闭） |
-| `--oc` `{off,eco,boost}` | 显卡频率与功率限制：off（默认）不做更改；eco 寻找每瓦最佳算力（降低核心电压、功率限制以及该币种不需要的频率）；boost 寻找最高算力（在有收益且结果正确时提高核心频率）。功率限制和电压绝不会超过出厂值。目前仅支持 NVIDIA；需要管理员权限（Windows 每次会话询问一次）或 root。暂停、降速和退出时恢复原始设置 |
-| `--oc-replace` | 与 --oc eco 或 boost 一起使用：对频率或功率限制已被其他程序（MSI Afterburner、HiveOS 超频）或用户更改的显卡从出厂设置开始；不使用时以这些设置为起点。无论哪种情况，停止挖矿时都会恢复这些设置 |
+| `--oc` `{off,eco,profit,boost}` | 显卡频率与功率限制：off（默认）不做更改；eco 寻找每瓦最佳算力（降低核心电压、功率限制以及该币种不需要的频率）；profit 从工作频率向下测量设置，运行扣除电费后收益最高的设置（--power-price；每 6 小时按最近 6 小时的价格检查，仅在高出 3% 时切换；所有设置都亏损时暂停）；boost 寻找最高算力（在有收益且结果正确时提高核心频率）。功率限制和电压绝不会超过出厂值。目前仅支持 NVIDIA；需要管理员权限（Windows 每次会话询问一次）或 root。暂停、降速和退出时恢复原始设置 |
+| `--oc-replace` | 与 --oc eco、profit 或 boost 一起使用：对频率或功率限制已被其他程序（MSI Afterburner、HiveOS 超频）或用户更改的显卡从出厂设置开始；不使用时以这些设置为起点。无论哪种情况，停止挖矿时都会恢复这些设置 |
+| `--oc-search-while-drawing` | 与 --oc 一起使用：即使另一个程序正在显卡上绘制（显示器、远程桌面）也继续寻找设置；默认情况下会等待其结束，因为绘制会使测量不准确 |
+| `--power-price` `PRICE` | 与 --oc profit 一起使用：每千瓦时电价（以 --power-currency 为单位）；未指定时，profit 模式像 eco 一样使用每瓦算力最高的设置 |
+| `--power-currency` `CODE` | --power-price 的货币（默认 USD；其他货币按公开的每日汇率换算） |
+| `--fan-target` `C` | 挖矿时通过设置风扇转速使每块显卡保持在此温度附近（50..85 C）：温度高则立即加快，温度低则过一段时间后减慢，接近目标时不变。默认关闭（风扇由驱动或其他程序控制）。目前仅支持 NVIDIA；需要管理员权限（Windows 每次会话询问一次）或 root。显卡停止挖矿时风扇恢复原来的控制方式；若有自行控制风扇的程序（MSI Afterburner），此功能会关闭 |
+| `--fan-min` `PERCENT` | 与 --fan-target 一起使用：风扇最低转速百分比（默认 0：驱动允许的最低值） |
 | `--oc-reset` | 在显示并确认后，清除 --oc 在每块显卡上找到的设置及其失败记录；下次运行 --oc 时重新搜索。显卡本身的设置不会改变。请先停止挖矿；在 Linux 上与 --oc 一样以 root 身份运行 |
 | `--api-port` `API_PORT` | 本地只读 JSON API 的端口（默认 4280，占用时自动选择） |
 | `--api-endpoint-file` `PATH` | 将本地 API 实际绑定的端口和会话 ID 写入此文件 |
@@ -320,7 +328,7 @@ curl -s http://127.0.0.1:4280/api/v1/summary
 ```
 
 ```json
-{"api_version":1,"product":"LiteMiner","version":"0.8.0","algorithm":"quantus","uptime_seconds":180.4,
+{"api_version":1,"product":"LiteMiner","version":"0.9.0","algorithm":"quantus","uptime_seconds":180.4,
  "health":"ok","devices":1,"device_states":{"mining":1},"rate":518.6,"unit":"MH/s","rate_window_seconds":60,
  "shares":{"accepted":2,"rejected":0,"submitted":2,"lost_unacknowledged":0,"discarded_stale":0,"verification_rejected":0,"pending":0},
  "max_temperature_c":64,"power_w":196.0,"pools":["qtc.kryptex.network:8049"]}
@@ -332,7 +340,7 @@ API 只监听本机回环接口（`--api-bind` 接受 `127.0.0.1`、`::1` 或 `l
 
 ## 显卡与算力
 
-LiteMiner 0.8.0 及其近期版本在 69 款显卡上的真实成绩。`?` 表示我们还没有测过这一组合，而不是它无法运行。
+LiteMiner 0.9.0 及其近期版本在 70 款显卡上的真实成绩。`?` 表示我们还没有测过这一组合，而不是它无法运行。
 
 #### GeForce 和 TITAN
 
@@ -345,7 +353,7 @@ LiteMiner 0.8.0 及其近期版本在 69 款显卡上的真实成绩。`?` 表�
 | RTX 5070 Ti | 223.7 | 893.7 | 2026-11 |
 | RTX 5060 | 91.2 | 374.1 | 2026-11 |
 | RTX 5060 Ti | 109.4 | 448.3 | 2026-11 |
-| RTX 4090 | 363.7 | 1476.4 | 2026-11 |
+| RTX 4090 | 363.7 | 1476.4 | 2026-12 |
 | RTX 4080 | 229.8 | 904.9 | 2026-11 |
 | RTX 4080 SUPER | 235.4 | 930.8 | 2026-11 |
 | RTX 4070 | 139.8 | 551.3 | 2026-11 |
@@ -402,6 +410,7 @@ LiteMiner 0.8.0 及其近期版本在 69 款显卡上的真实成绩。`?` 表�
 |---|---:|---:|---|
 | A10 | 92.8 | 396.6 | 2026-11 |
 | A100 PCIe | 194.7 | 404.8 | 2026-10 |
+| A100 SXM4 | 237.8 | 602.0 | 2026-12 |
 | Quadro P4000 | 6.12 | 47.5 | 2026-11 |
 | RTX A2000 | 31.9 | 146.7 | 2026-10 |
 | RTX A4000 | 80.1 | 313.7 | 2026-11 |

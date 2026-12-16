@@ -12,7 +12,7 @@
 <a href="#gpus-and-hashrate"><img alt="GPUs" src="https://img.shields.io/badge/GPU-NVIDIA%20%7C%20AMD-76b900?logo=nvidia&logoColor=white"></a>
 <a href="#coins-algorithms-and-dev-fee"><img alt="Coins" src="https://img.shields.io/badge/coins-PRL%20%7C%20QTC-e8a33d"></a>
 <a href="#coins-algorithms-and-dev-fee"><img alt="Dev fee" src="https://img.shields.io/badge/dev%20fee-2%25-555555"></a>
-<a href="https://www.virustotal.com/gui/file/0aeb66d47a66c5424632c48570a80f2748ade8bbb24558e3ee965833657bb79d"><img alt="VirusTotal" src="https://img.shields.io/badge/VirusTotal-report-394eff?logo=virustotal&logoColor=white"></a>
+<a href="https://www.virustotal.com/gui/file/31a02ad875142c2c85ec7037e749542007066a33e5de52fcc30e9451fd429f4d"><img alt="VirusTotal" src="https://img.shields.io/badge/VirusTotal-report-394eff?logo=virustotal&logoColor=white"></a>
 <a href="#support"><img alt="Support" src="https://img.shields.io/badge/support-lmsupp%40proton.me-6d4aff?logo=protonmail&logoColor=white"></a>
 <a href="https://t.me/liteminergpu"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-%40liteminergpu-26A5E4?logo=telegram&logoColor=white"></a>
 <a href="https://discord.com/users/1572214196995624980"><img alt="Discord" src="https://img.shields.io/badge/Discord-liteminer.support-5865F2?logo=discord&logoColor=white"></a>
@@ -70,9 +70,11 @@ And a few things you will never have to think about:
 
 ### Windows
 
-1. [Download the latest release](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0-windows-x64-portable.zip) (`LiteMiner-0.8.0-windows-x64-portable.zip`).
+1. [Download the latest release](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0-windows-x64-portable.zip) (`LiteMiner-0.9.0-windows-x64-portable.zip`).
 2. Unpack the archive into any folder.
 3. Start **`LiteMiner-GUI.exe`**. The setup assistant will guide you through the rest.
+
+Or download only [`LiteMiner-GUI.exe`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-GUI.exe): the same desktop app in one file, it starts without unpacking.
 
 Prefer the terminal? Enter your wallet (and your pool, if you use another one) at the top of `start_LiteMiner_pearl.bat` or `start_LiteMiner_quantus.bat` and run it, or start the miner directly:
 
@@ -84,7 +86,7 @@ LiteMiner.exe -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLE
 Or download, unpack and start it with a single PowerShell command:
 
 ```powershell
-irm https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0-windows-x64-portable.zip -OutFile LiteMiner.zip; Expand-Archive LiteMiner.zip .; .\LiteMiner-0.8.0-windows-x64\LiteMiner-GUI.exe
+irm https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0-windows-x64-portable.zip -OutFile LiteMiner.zip; Expand-Archive LiteMiner.zip .; .\LiteMiner-0.9.0-windows-x64\LiteMiner-GUI.exe
 ```
 
 Requirements: Windows 10 or 11 (x64) and an up-to-date graphics driver. The desktop app needs Windows 10 version 1809 or newer; the terminal miner (`LiteMiner.exe` and the `.bat` files) runs on any Windows 10 x64.
@@ -99,13 +101,13 @@ The fastest way: one command downloads, unpacks and starts mining. Replace `YOUR
 Pearl:
 
 ```bash
-curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0-linux-x64-portable.tar.gz | tar -xz && cd LiteMiner-0.8.0-linux-x64 && ./LiteMiner -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
+curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0-linux-x64-portable.tar.gz | tar -xz && cd LiteMiner-0.9.0-linux-x64 && ./LiteMiner -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
 ```
 
 Quantus:
 
 ```bash
-curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0-linux-x64-portable.tar.gz | tar -xz && cd LiteMiner-0.8.0-linux-x64 && ./LiteMiner -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLET -w rig1
+curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0-linux-x64-portable.tar.gz | tar -xz && cd LiteMiner-0.9.0-linux-x64 && ./LiteMiner -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLET -w rig1
 ```
 
 The same folder contains the desktop app: `./LiteMiner-GUI`.
@@ -114,20 +116,20 @@ Packages for different distributions:
 
 ```bash
 # Debian, Ubuntu, Linux Mint, Pop!_OS
-wget https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer_0.8.0_amd64.deb https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer-gui_0.8.0_amd64.deb
-sudo apt install ./liteminer_0.8.0_amd64.deb ./liteminer-gui_0.8.0_amd64.deb
+wget https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer_0.9.0_amd64.deb https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer-gui_0.9.0_amd64.deb
+sudo apt install ./liteminer_0.9.0_amd64.deb ./liteminer-gui_0.9.0_amd64.deb
 ```
 
 ```bash
 # Fedora, RHEL, AlmaLinux, Rocky Linux (openSUSE: sudo zypper install ...)
-sudo dnf install https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer-0.8.0-1.x86_64.rpm https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer-gui-0.8.0-1.x86_64.rpm
+sudo dnf install https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer-0.9.0-1.x86_64.rpm https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer-gui-0.9.0-1.x86_64.rpm
 ```
 
 ```bash
 # Flatpak
-wget https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0.flatpak
+wget https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0.flatpak
 flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
-flatpak install --user ./LiteMiner-0.8.0.flatpak
+flatpak install --user ./LiteMiner-0.9.0.flatpak
 flatpak run org.liteminer.LiteMiner
 ```
 
@@ -146,7 +148,7 @@ Create a flight sheet: **Coin**: your coin, **Wallet**: your wallet, **Pool**: *
 | Field | Value |
 |---|---|
 | Miner name | `liteminer` (filled in from the URL) |
-| Installation URL | `https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer-0.8.0.tar.gz` |
+| Installation URL | `https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer-0.9.0.tar.gz` |
 | Hash algorithm | `pearlhash` or `quantus` |
 | Wallet and worker template | `%WAL%.%WORKER_NAME%` or `%WAL%/%WORKER_NAME%` |
 | Pool URL | `stratum+ssl://prl.kryptex.network:8048` (Pearl) or `stratum+ssl://qtc.kryptex.network:8049` (Quantus) |
@@ -161,40 +163,41 @@ Docker needs a Linux host (or Windows with Docker Desktop and WSL 2) with the NV
 
 ```bash
 docker run -d --name liteminer --gpus all --restart unless-stopped -v liteminer-data:/data \
-  liteminer/liteminer:0.8.0 -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
+  liteminer/liteminer:0.9.0 -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
 docker logs -f liteminer
 ```
 
 Instead of options, the container also accepts the environment variables `LITEMINER_ALGORITHM`, `LITEMINER_POOL`, `LITEMINER_WALLET`, `LITEMINER_WORKER`, `LITEMINER_PASSWORD` and `LITEMINER_DEVICES`. Keep the `/data` volume: it holds the logs and the tuning results of each GPU, so a restart does not tune again. `docker stop -t 60 liteminer` lets every GPU finish its current work.
 
-In a GPU cloud, choose the `liteminer/liteminer:0.8.0` image and set `LITEMINER_ALGORITHM`, `LITEMINER_POOL` and `LITEMINER_WALLET` in the environment variables of the template. Or take any Ubuntu image with CUDA (for example `nvidia/cuda:12.4.1-base-ubuntu22.04`) and use this as the on-start script:
+In a GPU cloud, choose the `liteminer/liteminer:0.9.0` image and set `LITEMINER_ALGORITHM`, `LITEMINER_POOL` and `LITEMINER_WALLET` in the environment variables of the template. Or take any Ubuntu image with CUDA (for example `nvidia/cuda:12.4.1-base-ubuntu22.04`) and use this as the on-start script:
 
 ```bash
 apt-get update && apt-get install -y --no-install-recommends ca-certificates curl
-curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0-linux-x64-portable.tar.gz | tar -xz -C /opt
-cd /opt/LiteMiner-0.8.0-linux-x64 && nohup ./LiteMiner -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLET -w cloud1 > /var/log/liteminer.log 2>&1 &
+curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0-linux-x64-portable.tar.gz | tar -xz -C /opt
+cd /opt/LiteMiner-0.9.0-linux-x64 && nohup ./LiteMiner -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLET -w cloud1 > /var/log/liteminer.log 2>&1 &
 ```
 
 All GPUs of the instance will mine. Follow the log with `tail -f /var/log/liteminer.log`. Rented servers often run hot by design: if the provider controls the temperatures, `--thermal off` leaves them to it.
 
 ## Downloads and checksums
 
-All files of release 0.8.0 are on the [releases page](https://github.com/liteminergpu/liteminer/releases/latest). To check a download against `SHA256SUMS.txt`, run `certutil -hashfile FILE SHA256` on Windows or `sha256sum -c --ignore-missing SHA256SUMS.txt` on Linux.
+All files of release 0.9.0 are on the [releases page](https://github.com/liteminergpu/liteminer/releases/latest). To check a download against `SHA256SUMS.txt`, run `certutil -hashfile FILE SHA256` on Windows or `sha256sum -c --ignore-missing SHA256SUMS.txt` on Linux.
 
 | Platform | File | Size | SHA-256 | Scan |
 |---|---|---:|---|---|
-| Windows x64 | [`LiteMiner-0.8.0-windows-x64-portable.zip`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0-windows-x64-portable.zip) | 88.3 MB | <sub>`0aeb66d47a66c5424632c48570a80f2748ade8bbb24558e3ee965833657bb79d`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/0aeb66d47a66c5424632c48570a80f2748ade8bbb24558e3ee965833657bb79d) |
-| Linux x64 | [`LiteMiner-0.8.0-linux-x64-portable.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0-linux-x64-portable.tar.gz) | 112.3 MB | <sub>`0f4f95195e654230bbdb775d047390b6575f2b454df1207f5b3185d9e7e4c6ee`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/0f4f95195e654230bbdb775d047390b6575f2b454df1207f5b3185d9e7e4c6ee) |
-| HiveOS | [`liteminer-0.8.0.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer-0.8.0.tar.gz) | 32.8 MB | <sub>`b469c4412276786191f56034e7fe9d756cdeda05477df5519b60c6e7c113a918`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/b469c4412276786191f56034e7fe9d756cdeda05477df5519b60c6e7c113a918) |
-| Docker build context | [`LiteMiner-0.8.0-docker.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0-docker.tar.gz) | 32.8 MB | <sub>`508275db4b436910e276b030164b7ee560c0adc6e1946a3e80324ac84b9eae24`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/508275db4b436910e276b030164b7ee560c0adc6e1946a3e80324ac84b9eae24) |
-| Debian / Ubuntu | [`liteminer_0.8.0_amd64.deb`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer_0.8.0_amd64.deb) | 32.9 MB | <sub>`f20d9b0792f970a752153d0f9811e932a52f3279ea2746273ad3fda021baa3e2`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/f20d9b0792f970a752153d0f9811e932a52f3279ea2746273ad3fda021baa3e2) |
-| Debian / Ubuntu | [`liteminer-gui_0.8.0_amd64.deb`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer-gui_0.8.0_amd64.deb) | 46.7 MB | <sub>`dd344257d8ee612ae75eaa93d1567166f3ba26217ebe4c1d3ed93df2c6614b04`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/dd344257d8ee612ae75eaa93d1567166f3ba26217ebe4c1d3ed93df2c6614b04) |
-| Fedora / RHEL / openSUSE | [`liteminer-0.8.0-1.x86_64.rpm`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer-0.8.0-1.x86_64.rpm) | 27.5 MB | <sub>`0be38b81e1ca73d1d0689c8a7e6ae1390cf0bb17f863c637d412005a48720f6f`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/0be38b81e1ca73d1d0689c8a7e6ae1390cf0bb17f863c637d412005a48720f6f) |
-| Fedora / RHEL / openSUSE | [`liteminer-gui-0.8.0-1.x86_64.rpm`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer-gui-0.8.0-1.x86_64.rpm) | 32.1 MB | <sub>`b8e4e00818b306f5f7e27dd24f06ec8d3b4ce203f56d689eee7d416f5402c3b5`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/b8e4e00818b306f5f7e27dd24f06ec8d3b4ce203f56d689eee7d416f5402c3b5) |
-| Flatpak (any distribution) | [`LiteMiner-0.8.0.flatpak`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0.flatpak) | 60.0 MB | <sub>`0b9cd20b2be842c72224e122b30bd4ad6a9619837b2bfa2701ac32deb6780291`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/0b9cd20b2be842c72224e122b30bd4ad6a9619837b2bfa2701ac32deb6780291) |
+| Windows x64 (portable) | [`LiteMiner-0.9.0-windows-x64-portable.zip`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0-windows-x64-portable.zip) | 119.3 MB | <sub>`31a02ad875142c2c85ec7037e749542007066a33e5de52fcc30e9451fd429f4d`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/31a02ad875142c2c85ec7037e749542007066a33e5de52fcc30e9451fd429f4d) |
+| Windows x64 (desktop app only) | [`LiteMiner-GUI.exe`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-GUI.exe) | 132.9 MB | <sub>`29a1c73832be4ea175190ff0ba956e462916b18b695d722b80c48aa89d200fd8`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/29a1c73832be4ea175190ff0ba956e462916b18b695d722b80c48aa89d200fd8) |
+| Linux x64 | [`LiteMiner-0.9.0-linux-x64-portable.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0-linux-x64-portable.tar.gz) | 115.5 MB | <sub>`4c647281a85624239bc105a36e2f67ce7a3d25a4a21130cc1e40fa8c591e9481`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/4c647281a85624239bc105a36e2f67ce7a3d25a4a21130cc1e40fa8c591e9481) |
+| HiveOS | [`liteminer-0.9.0.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer-0.9.0.tar.gz) | 34.0 MB | <sub>`16d3f3c5e5e2dba327ff92c6078ee790787a4989d59f4f00bf91a746ed8f3f60`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/16d3f3c5e5e2dba327ff92c6078ee790787a4989d59f4f00bf91a746ed8f3f60) |
+| Docker build context | [`LiteMiner-0.9.0-docker.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0-docker.tar.gz) | 33.9 MB | <sub>`34d4f31d9441921e26ee7b6ea6348ec3b47583797806ba1651cf408978f60799`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/34d4f31d9441921e26ee7b6ea6348ec3b47583797806ba1651cf408978f60799) |
+| Debian / Ubuntu | [`liteminer_0.9.0_amd64.deb`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer_0.9.0_amd64.deb) | 34.1 MB | <sub>`6c12e0d3f88d032d38b12300585fe7dccf8e513da6365f9f2adfefac9627ec65`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/6c12e0d3f88d032d38b12300585fe7dccf8e513da6365f9f2adfefac9627ec65) |
+| Debian / Ubuntu | [`liteminer-gui_0.9.0_amd64.deb`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer-gui_0.9.0_amd64.deb) | 47.6 MB | <sub>`937bfbd69b25531950580a39e5a3729a3e103f5a3dc8664418a45cb9b74819c2`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/937bfbd69b25531950580a39e5a3729a3e103f5a3dc8664418a45cb9b74819c2) |
+| Fedora / RHEL / openSUSE | [`liteminer-0.9.0-1.x86_64.rpm`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer-0.9.0-1.x86_64.rpm) | 28.3 MB | <sub>`d2909ee763f5a889874669c91f6738751320e2061184bef7d8cd05760f31670e`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/d2909ee763f5a889874669c91f6738751320e2061184bef7d8cd05760f31670e) |
+| Fedora / RHEL / openSUSE | [`liteminer-gui-0.9.0-1.x86_64.rpm`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer-gui-0.9.0-1.x86_64.rpm) | 32.7 MB | <sub>`a4df93277cc7ae297557ed9b1bb7d9ca6e9eab39b6845d6002971975cabc63c7`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/a4df93277cc7ae297557ed9b1bb7d9ca6e9eab39b6845d6002971975cabc63c7) |
+| Flatpak (any distribution) | [`LiteMiner-0.9.0.flatpak`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0.flatpak) | 61.5 MB | <sub>`469b433229803be9dc8078e2d740dc81adc491768b8939ff0a82ddfbb5b082ff`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/469b433229803be9dc8078e2d740dc81adc491768b8939ff0a82ddfbb5b082ff) |
 
 > [!IMPORTANT]
-> Antivirus programs flag almost every miner as a "potentially unwanted program" or a "coin miner". This is a category, not a specific threat, which is why the VirusTotal reports are linked openly above. Download LiteMiner only from this page and compare the checksum. If Windows Defender removes the file, add the LiteMiner folder to its exclusions.
+> Antivirus programs flag almost every miner as a "potentially unwanted program" or a "coin miner". This is a category, not a specific threat, which is why the VirusTotal reports are linked openly above. Download LiteMiner only from this page and compare the checksum. If Windows Defender removes the file, add the LiteMiner folder to its exclusions. Windows 11 Smart App Control, if it is on, blocks programs without a publisher signature, LiteMiner included, and offers no "run anyway" button; LiteMiner then runs only with Smart App Control switched off (Windows Security → App & browser control).
 
 ## Coins, algorithms and dev fee
 
@@ -260,8 +263,13 @@ The terminal miner offers the same in its configuration file (`LiteMiner --init`
 | `--no-load-pause` | keep mining at the lowest level instead of pausing while other programs load the GPU heavily; selects --background unless --idle-only is given |
 | `--mine-on-battery` | keep mining while the computer runs on battery (default: paused until it is on mains power again; on battery the hash rate is usually much lower) |
 | `--allow-sleep` | let the computer go to sleep by its idle timer while mining (default: it stays awake while a GPU mines; the display may still turn off) |
-| `--oc` `{off,eco,boost}` | GPU clocks and power limit: off (default) leaves them alone; eco finds the best hash rate per watt (lower core voltage, power limit and the clocks the coin does not need); boost finds the highest hash rate (a higher core clock while it pays and the results stay correct). The power limit and the voltage never go above the factory values. NVIDIA only for now; needs administrator rights (Windows asks once per session) or root. The original settings return on pause, slowdown and exit |
-| `--oc-replace` | with --oc eco or boost: start from the factory settings on GPUs whose clocks or power limit another program (MSI Afterburner, HiveOS OC) or the user changed; without it those settings are the starting point. Either way they return when mining stops |
+| `--oc` `{off,eco,profit,boost}` | GPU clocks and power limit: off (default) leaves them alone; eco finds the best hash rate per watt (lower core voltage, power limit and the clocks the coin does not need); profit measures settings from the working clock down and runs the one that earns the most after electricity (--power-price; checked every 6 hours by the prices of the last 6 hours, a change only for 3% more; paused while every setting loses money); boost finds the highest hash rate (a higher core clock while it pays and the results stay correct). The power limit and the voltage never go above the factory values. NVIDIA only for now; needs administrator rights (Windows asks once per session) or root. The original settings return on pause, slowdown and exit |
+| `--oc-replace` | with --oc eco, profit or boost: start from the factory settings on GPUs whose clocks or power limit another program (MSI Afterburner, HiveOS OC) or the user changed; without it those settings are the starting point. Either way they return when mining stops |
+| `--oc-search-while-drawing` | with --oc: search the settings even while another program draws on the GPU (a monitor, a remote desktop); by default the search waits for that to end, as the drawing makes its measurements wrong |
+| `--power-price` `PRICE` | with --oc profit: the electricity price per kWh (in --power-currency); without it profit mode runs the settings with the most hash rate per watt, as eco |
+| `--power-currency` `CODE` | the currency of --power-price (default USD; others by public daily exchange rates) |
+| `--fan-target` `C` | keep each GPU near this temperature while it mines (50..85 C) by setting its fan speed: hotter - faster at once, cooler - slower after a while, no change near the target. Off by default (the driver or another program sets the fans). NVIDIA only for now; administrator rights (Windows asks once per session) or root. The fans return to their earlier control when the GPU stops mining; a program that sets the fans itself (MSI Afterburner) turns it off |
+| `--fan-min` `PERCENT` | with --fan-target: the lowest fan speed in percent (default 0: the lowest the driver allows) |
 | `--oc-reset` | forget the settings --oc found and its failure records on every GPU, after showing them and asking; the next --oc run searches again. The GPU settings themselves do not change. Stop mining first; on Linux run it as root, as --oc |
 | `--api-port` `API_PORT` | local read-only JSON API port (default 4280, automatic if busy) |
 | `--api-endpoint-file` `PATH` | write the bound local API port and session ID to this file |
@@ -320,7 +328,7 @@ curl -s http://127.0.0.1:4280/api/v1/summary
 ```
 
 ```json
-{"api_version":1,"product":"LiteMiner","version":"0.8.0","algorithm":"quantus","uptime_seconds":180.4,
+{"api_version":1,"product":"LiteMiner","version":"0.9.0","algorithm":"quantus","uptime_seconds":180.4,
  "health":"ok","devices":1,"device_states":{"mining":1},"rate":518.6,"unit":"MH/s","rate_window_seconds":60,
  "shares":{"accepted":2,"rejected":0,"submitted":2,"lost_unacknowledged":0,"discarded_stale":0,"verification_rejected":0,"pending":0},
  "max_temperature_c":64,"power_w":196.0,"pools":["qtc.kryptex.network:8049"]}
@@ -332,7 +340,7 @@ The API listens only on the loopback interface (`--api-bind` accepts `127.0.0.1`
 
 ## GPUs and hashrate
 
-Real results of LiteMiner 0.8.0 and its recent builds on 69 GPU models. A `?` means we have not measured that combination yet, not that it does not work.
+Real results of LiteMiner 0.9.0 and its recent builds on 70 GPU models. A `?` means we have not measured that combination yet, not that it does not work.
 
 #### GeForce and TITAN
 
@@ -345,7 +353,7 @@ Real results of LiteMiner 0.8.0 and its recent builds on 69 GPU models. A `?` me
 | RTX 5070 Ti | 223.7 | 893.7 | 2026-11 |
 | RTX 5060 | 91.2 | 374.1 | 2026-11 |
 | RTX 5060 Ti | 109.4 | 448.3 | 2026-11 |
-| RTX 4090 | 363.7 | 1476.4 | 2026-11 |
+| RTX 4090 | 363.7 | 1476.4 | 2026-12 |
 | RTX 4080 | 229.8 | 904.9 | 2026-11 |
 | RTX 4080 SUPER | 235.4 | 930.8 | 2026-11 |
 | RTX 4070 | 139.8 | 551.3 | 2026-11 |
@@ -402,6 +410,7 @@ Real results of LiteMiner 0.8.0 and its recent builds on 69 GPU models. A `?` me
 |---|---:|---:|---|
 | A10 | 92.8 | 396.6 | 2026-11 |
 | A100 PCIe | 194.7 | 404.8 | 2026-10 |
+| A100 SXM4 | 237.8 | 602.0 | 2026-12 |
 | Quadro P4000 | 6.12 | 47.5 | 2026-11 |
 | RTX A2000 | 31.9 | 146.7 | 2026-10 |
 | RTX A4000 | 80.1 | 313.7 | 2026-11 |

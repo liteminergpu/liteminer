@@ -12,7 +12,7 @@
 <a href="#gpu와-해시레이트"><img alt="GPUs" src="https://img.shields.io/badge/GPU-NVIDIA%20%7C%20AMD-76b900?logo=nvidia&logoColor=white"></a>
 <a href="#코인-알고리즘-개발자-수수료"><img alt="Coins" src="https://img.shields.io/badge/coins-PRL%20%7C%20QTC-e8a33d"></a>
 <a href="#코인-알고리즘-개발자-수수료"><img alt="Dev fee" src="https://img.shields.io/badge/dev%20fee-2%25-555555"></a>
-<a href="https://www.virustotal.com/gui/file/0aeb66d47a66c5424632c48570a80f2748ade8bbb24558e3ee965833657bb79d"><img alt="VirusTotal" src="https://img.shields.io/badge/VirusTotal-report-394eff?logo=virustotal&logoColor=white"></a>
+<a href="https://www.virustotal.com/gui/file/31a02ad875142c2c85ec7037e749542007066a33e5de52fcc30e9451fd429f4d"><img alt="VirusTotal" src="https://img.shields.io/badge/VirusTotal-report-394eff?logo=virustotal&logoColor=white"></a>
 <a href="#지원"><img alt="Support" src="https://img.shields.io/badge/support-lmsupp%40proton.me-6d4aff?logo=protonmail&logoColor=white"></a>
 <a href="https://t.me/liteminergpu"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-%40liteminergpu-26A5E4?logo=telegram&logoColor=white"></a>
 <a href="https://discord.com/users/1572214196995624980"><img alt="Discord" src="https://img.shields.io/badge/Discord-liteminer.support-5865F2?logo=discord&logoColor=white"></a>
@@ -70,9 +70,11 @@ LiteMiner는 여러분이 늘 원하던 채굴기입니다. GPU 아키텍처마�
 
 ### Windows
 
-1. [최신 릴리스를 다운로드](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0-windows-x64-portable.zip)합니다(`LiteMiner-0.8.0-windows-x64-portable.zip`).
+1. [최신 릴리스를 다운로드](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0-windows-x64-portable.zip)합니다(`LiteMiner-0.9.0-windows-x64-portable.zip`).
 2. 압축을 원하는 폴더에 풉니다.
 3. **`LiteMiner-GUI.exe`** 파일을 실행합니다. 나머지는 설정 도우미가 안내합니다.
+
+또는 [`LiteMiner-GUI.exe`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-GUI.exe)만 다운로드하세요. 같은 데스크톱 앱을 파일 하나로 만든 것으로, 압축을 풀지 않고 바로 실행됩니다.
 
 터미널이 더 편하다면 `start_LiteMiner_pearl.bat` 또는 `start_LiteMiner_quantus.bat` 맨 위에 지갑(다른 풀을 쓴다면 풀도)을 입력하고 실행하거나, 채굴기를 직접 실행하세요.
 
@@ -84,7 +86,7 @@ LiteMiner.exe -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLE
 또는 PowerShell 명령 하나로 다운로드, 압축 해제, 실행까지 할 수 있습니다.
 
 ```powershell
-irm https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0-windows-x64-portable.zip -OutFile LiteMiner.zip; Expand-Archive LiteMiner.zip .; .\LiteMiner-0.8.0-windows-x64\LiteMiner-GUI.exe
+irm https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0-windows-x64-portable.zip -OutFile LiteMiner.zip; Expand-Archive LiteMiner.zip .; .\LiteMiner-0.9.0-windows-x64\LiteMiner-GUI.exe
 ```
 
 요구 사항: Windows 10 또는 11(x64)과 최신 그래픽 드라이버. 데스크톱 앱은 Windows 10 버전 1809 이상이 필요하고, 터미널 채굴기(`LiteMiner.exe`와 `.bat` 파일)는 모든 Windows 10 x64에서 실행됩니다.
@@ -99,13 +101,13 @@ irm https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner
 Pearl:
 
 ```bash
-curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0-linux-x64-portable.tar.gz | tar -xz && cd LiteMiner-0.8.0-linux-x64 && ./LiteMiner -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
+curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0-linux-x64-portable.tar.gz | tar -xz && cd LiteMiner-0.9.0-linux-x64 && ./LiteMiner -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
 ```
 
 Quantus:
 
 ```bash
-curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0-linux-x64-portable.tar.gz | tar -xz && cd LiteMiner-0.8.0-linux-x64 && ./LiteMiner -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLET -w rig1
+curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0-linux-x64-portable.tar.gz | tar -xz && cd LiteMiner-0.9.0-linux-x64 && ./LiteMiner -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLET -w rig1
 ```
 
 같은 폴더에 데스크톱 앱도 있습니다: `./LiteMiner-GUI`
@@ -114,20 +116,20 @@ curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/Li
 
 ```bash
 # Debian, Ubuntu, Linux Mint, Pop!_OS
-wget https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer_0.8.0_amd64.deb https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer-gui_0.8.0_amd64.deb
-sudo apt install ./liteminer_0.8.0_amd64.deb ./liteminer-gui_0.8.0_amd64.deb
+wget https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer_0.9.0_amd64.deb https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer-gui_0.9.0_amd64.deb
+sudo apt install ./liteminer_0.9.0_amd64.deb ./liteminer-gui_0.9.0_amd64.deb
 ```
 
 ```bash
 # Fedora, RHEL, AlmaLinux, Rocky Linux (openSUSE: sudo zypper install ...)
-sudo dnf install https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer-0.8.0-1.x86_64.rpm https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer-gui-0.8.0-1.x86_64.rpm
+sudo dnf install https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer-0.9.0-1.x86_64.rpm https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer-gui-0.9.0-1.x86_64.rpm
 ```
 
 ```bash
 # Flatpak
-wget https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0.flatpak
+wget https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0.flatpak
 flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
-flatpak install --user ./LiteMiner-0.8.0.flatpak
+flatpak install --user ./LiteMiner-0.9.0.flatpak
 flatpak run org.liteminer.LiteMiner
 ```
 
@@ -146,7 +148,7 @@ HiveOS에서 Pearl 코인은 **PRL**, Quantus 코인은 **QUAN**입니다. HiveO
 | 항목 | 값 |
 |---|---|
 | Miner name | `liteminer` (URL에서 자동 입력) |
-| Installation URL | `https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer-0.8.0.tar.gz` |
+| Installation URL | `https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer-0.9.0.tar.gz` |
 | Hash algorithm | `pearlhash` 또는 `quantus` |
 | Wallet and worker template | `%WAL%.%WORKER_NAME%` 또는 `%WAL%/%WORKER_NAME%` |
 | Pool URL | `stratum+ssl://prl.kryptex.network:8048` (Pearl) 또는 `stratum+ssl://qtc.kryptex.network:8049` (Quantus) |
@@ -161,40 +163,41 @@ Docker를 쓰려면 NVIDIA 드라이버와 [NVIDIA Container Toolkit](https://do
 
 ```bash
 docker run -d --name liteminer --gpus all --restart unless-stopped -v liteminer-data:/data \
-  liteminer/liteminer:0.8.0 -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
+  liteminer/liteminer:0.9.0 -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
 docker logs -f liteminer
 ```
 
 옵션 대신 환경 변수 `LITEMINER_ALGORITHM`, `LITEMINER_POOL`, `LITEMINER_WALLET`, `LITEMINER_WORKER`, `LITEMINER_PASSWORD`, `LITEMINER_DEVICES`도 사용할 수 있습니다. `/data` 볼륨은 유지하세요. 로그와 GPU별 튜닝 결과가 저장되어, 다시 시작해도 튜닝을 반복하지 않습니다. `docker stop -t 60 liteminer`를 쓰면 각 GPU가 현재 작업을 마친 뒤 멈춥니다.
 
-GPU 클라우드에서는 `liteminer/liteminer:0.8.0` 이미지를 선택하고 템플릿의 환경 변수에 `LITEMINER_ALGORITHM`, `LITEMINER_POOL`, `LITEMINER_WALLET`을 설정하세요. 또는 CUDA가 포함된 아무 Ubuntu 이미지(예: `nvidia/cuda:12.4.1-base-ubuntu22.04`)를 고르고 다음을 시작 스크립트(on-start script)로 지정하세요.
+GPU 클라우드에서는 `liteminer/liteminer:0.9.0` 이미지를 선택하고 템플릿의 환경 변수에 `LITEMINER_ALGORITHM`, `LITEMINER_POOL`, `LITEMINER_WALLET`을 설정하세요. 또는 CUDA가 포함된 아무 Ubuntu 이미지(예: `nvidia/cuda:12.4.1-base-ubuntu22.04`)를 고르고 다음을 시작 스크립트(on-start script)로 지정하세요.
 
 ```bash
 apt-get update && apt-get install -y --no-install-recommends ca-certificates curl
-curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0-linux-x64-portable.tar.gz | tar -xz -C /opt
-cd /opt/LiteMiner-0.8.0-linux-x64 && nohup ./LiteMiner -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLET -w cloud1 > /var/log/liteminer.log 2>&1 &
+curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0-linux-x64-portable.tar.gz | tar -xz -C /opt
+cd /opt/LiteMiner-0.9.0-linux-x64 && nohup ./LiteMiner -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLET -w cloud1 > /var/log/liteminer.log 2>&1 &
 ```
 
 인스턴스의 모든 GPU가 채굴합니다. 로그는 `tail -f /var/log/liteminer.log`로 볼 수 있습니다. 임대 서버는 원래 높은 온도로 동작하도록 설계된 경우가 많습니다. 온도를 제공 업체가 관리한다면 `--thermal off`로 온도 관리를 업체에 맡기세요.
 
 ## 다운로드와 체크섬
 
-0.8.0 릴리스의 모든 파일은 [릴리스 페이지](https://github.com/liteminergpu/liteminer/releases/latest)에 있습니다. 다운로드한 파일을 `SHA256SUMS.txt`와 대조하려면 Windows에서는 `certutil -hashfile 파일 SHA256`, Linux에서는 `sha256sum -c --ignore-missing SHA256SUMS.txt`를 실행하세요.
+0.9.0 릴리스의 모든 파일은 [릴리스 페이지](https://github.com/liteminergpu/liteminer/releases/latest)에 있습니다. 다운로드한 파일을 `SHA256SUMS.txt`와 대조하려면 Windows에서는 `certutil -hashfile 파일 SHA256`, Linux에서는 `sha256sum -c --ignore-missing SHA256SUMS.txt`를 실행하세요.
 
 | 플랫폼 | 파일 | 크기 | SHA-256 | 검사 |
 |---|---|---:|---|---|
-| Windows x64 | [`LiteMiner-0.8.0-windows-x64-portable.zip`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0-windows-x64-portable.zip) | 88.3 MB | <sub>`0aeb66d47a66c5424632c48570a80f2748ade8bbb24558e3ee965833657bb79d`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/0aeb66d47a66c5424632c48570a80f2748ade8bbb24558e3ee965833657bb79d) |
-| Linux x64 | [`LiteMiner-0.8.0-linux-x64-portable.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0-linux-x64-portable.tar.gz) | 112.3 MB | <sub>`0f4f95195e654230bbdb775d047390b6575f2b454df1207f5b3185d9e7e4c6ee`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/0f4f95195e654230bbdb775d047390b6575f2b454df1207f5b3185d9e7e4c6ee) |
-| HiveOS | [`liteminer-0.8.0.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer-0.8.0.tar.gz) | 32.8 MB | <sub>`b469c4412276786191f56034e7fe9d756cdeda05477df5519b60c6e7c113a918`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/b469c4412276786191f56034e7fe9d756cdeda05477df5519b60c6e7c113a918) |
-| Docker(빌드 컨텍스트) | [`LiteMiner-0.8.0-docker.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0-docker.tar.gz) | 32.8 MB | <sub>`508275db4b436910e276b030164b7ee560c0adc6e1946a3e80324ac84b9eae24`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/508275db4b436910e276b030164b7ee560c0adc6e1946a3e80324ac84b9eae24) |
-| Debian / Ubuntu | [`liteminer_0.8.0_amd64.deb`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer_0.8.0_amd64.deb) | 32.9 MB | <sub>`f20d9b0792f970a752153d0f9811e932a52f3279ea2746273ad3fda021baa3e2`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/f20d9b0792f970a752153d0f9811e932a52f3279ea2746273ad3fda021baa3e2) |
-| Debian / Ubuntu | [`liteminer-gui_0.8.0_amd64.deb`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer-gui_0.8.0_amd64.deb) | 46.7 MB | <sub>`dd344257d8ee612ae75eaa93d1567166f3ba26217ebe4c1d3ed93df2c6614b04`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/dd344257d8ee612ae75eaa93d1567166f3ba26217ebe4c1d3ed93df2c6614b04) |
-| Fedora / RHEL / openSUSE | [`liteminer-0.8.0-1.x86_64.rpm`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer-0.8.0-1.x86_64.rpm) | 27.5 MB | <sub>`0be38b81e1ca73d1d0689c8a7e6ae1390cf0bb17f863c637d412005a48720f6f`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/0be38b81e1ca73d1d0689c8a7e6ae1390cf0bb17f863c637d412005a48720f6f) |
-| Fedora / RHEL / openSUSE | [`liteminer-gui-0.8.0-1.x86_64.rpm`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/liteminer-gui-0.8.0-1.x86_64.rpm) | 32.1 MB | <sub>`b8e4e00818b306f5f7e27dd24f06ec8d3b4ce203f56d689eee7d416f5402c3b5`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/b8e4e00818b306f5f7e27dd24f06ec8d3b4ce203f56d689eee7d416f5402c3b5) |
-| Flatpak(모든 배포판) | [`LiteMiner-0.8.0.flatpak`](https://github.com/liteminergpu/liteminer/releases/download/v0.8.0/LiteMiner-0.8.0.flatpak) | 60.0 MB | <sub>`0b9cd20b2be842c72224e122b30bd4ad6a9619837b2bfa2701ac32deb6780291`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/0b9cd20b2be842c72224e122b30bd4ad6a9619837b2bfa2701ac32deb6780291) |
+| Windows x64 (포터블) | [`LiteMiner-0.9.0-windows-x64-portable.zip`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0-windows-x64-portable.zip) | 119.3 MB | <sub>`31a02ad875142c2c85ec7037e749542007066a33e5de52fcc30e9451fd429f4d`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/31a02ad875142c2c85ec7037e749542007066a33e5de52fcc30e9451fd429f4d) |
+| Windows x64 (데스크톱 앱만) | [`LiteMiner-GUI.exe`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-GUI.exe) | 132.9 MB | <sub>`29a1c73832be4ea175190ff0ba956e462916b18b695d722b80c48aa89d200fd8`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/29a1c73832be4ea175190ff0ba956e462916b18b695d722b80c48aa89d200fd8) |
+| Linux x64 | [`LiteMiner-0.9.0-linux-x64-portable.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0-linux-x64-portable.tar.gz) | 115.5 MB | <sub>`4c647281a85624239bc105a36e2f67ce7a3d25a4a21130cc1e40fa8c591e9481`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/4c647281a85624239bc105a36e2f67ce7a3d25a4a21130cc1e40fa8c591e9481) |
+| HiveOS | [`liteminer-0.9.0.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer-0.9.0.tar.gz) | 34.0 MB | <sub>`16d3f3c5e5e2dba327ff92c6078ee790787a4989d59f4f00bf91a746ed8f3f60`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/16d3f3c5e5e2dba327ff92c6078ee790787a4989d59f4f00bf91a746ed8f3f60) |
+| Docker(빌드 컨텍스트) | [`LiteMiner-0.9.0-docker.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0-docker.tar.gz) | 33.9 MB | <sub>`34d4f31d9441921e26ee7b6ea6348ec3b47583797806ba1651cf408978f60799`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/34d4f31d9441921e26ee7b6ea6348ec3b47583797806ba1651cf408978f60799) |
+| Debian / Ubuntu | [`liteminer_0.9.0_amd64.deb`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer_0.9.0_amd64.deb) | 34.1 MB | <sub>`6c12e0d3f88d032d38b12300585fe7dccf8e513da6365f9f2adfefac9627ec65`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/6c12e0d3f88d032d38b12300585fe7dccf8e513da6365f9f2adfefac9627ec65) |
+| Debian / Ubuntu | [`liteminer-gui_0.9.0_amd64.deb`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer-gui_0.9.0_amd64.deb) | 47.6 MB | <sub>`937bfbd69b25531950580a39e5a3729a3e103f5a3dc8664418a45cb9b74819c2`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/937bfbd69b25531950580a39e5a3729a3e103f5a3dc8664418a45cb9b74819c2) |
+| Fedora / RHEL / openSUSE | [`liteminer-0.9.0-1.x86_64.rpm`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer-0.9.0-1.x86_64.rpm) | 28.3 MB | <sub>`d2909ee763f5a889874669c91f6738751320e2061184bef7d8cd05760f31670e`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/d2909ee763f5a889874669c91f6738751320e2061184bef7d8cd05760f31670e) |
+| Fedora / RHEL / openSUSE | [`liteminer-gui-0.9.0-1.x86_64.rpm`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/liteminer-gui-0.9.0-1.x86_64.rpm) | 32.7 MB | <sub>`a4df93277cc7ae297557ed9b1bb7d9ca6e9eab39b6845d6002971975cabc63c7`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/a4df93277cc7ae297557ed9b1bb7d9ca6e9eab39b6845d6002971975cabc63c7) |
+| Flatpak(모든 배포판) | [`LiteMiner-0.9.0.flatpak`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.0/LiteMiner-0.9.0.flatpak) | 61.5 MB | <sub>`469b433229803be9dc8078e2d740dc81adc491768b8939ff0a82ddfbb5b082ff`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/469b433229803be9dc8078e2d740dc81adc491768b8939ff0a82ddfbb5b082ff) |
 
 > [!IMPORTANT]
-> 백신 프로그램은 거의 모든 채굴기를 '잠재적으로 원치 않는 프로그램'이나 '코인 채굴기'로 탐지합니다. 이는 특정 위협이 아니라 분류에 따른 탐지이므로 위 표에 VirusTotal 보고서를 공개해 두었습니다. LiteMiner는 이 페이지에서만 다운로드하고 체크섬을 대조하세요. Windows Defender가 파일을 삭제하면 LiteMiner 폴더를 제외 목록에 추가하세요.
+> 백신 프로그램은 거의 모든 채굴기를 '잠재적으로 원치 않는 프로그램'이나 '코인 채굴기'로 탐지합니다. 이는 특정 위협이 아니라 분류에 따른 탐지이므로 위 표에 VirusTotal 보고서를 공개해 두었습니다. LiteMiner는 이 페이지에서만 다운로드하고 체크섬을 대조하세요. Windows Defender가 파일을 삭제하면 LiteMiner 폴더를 제외 목록에 추가하세요. Windows 11의 스마트 앱 컨트롤(Smart App Control)이 켜져 있으면 게시자 서명이 없는 프로그램은 LiteMiner를 포함해 차단되며 "그래도 실행" 버튼도 없습니다. 이 경우 LiteMiner는 이 기능을 끈 상태에서만 실행됩니다(Windows 보안 → 앱 및 브라우저 컨트롤).
 
 ## 코인, 알고리즘, 개발자 수수료
 
@@ -260,8 +263,13 @@ LiteMiner는 해당 코인의 Stratum 프로토콜을 지원하는 모든 풀과
 | `--no-load-pause` | 다른 프로그램이 GPU를 많이 사용해도 일시 중지하지 않고 가장 낮은 단계로 계속 채굴. `--idle-only`가 없으면 `--background`를 켬 |
 | `--mine-on-battery` | 배터리로 동작할 때도 계속 채굴(기본값: 전원에 연결될 때까지 일시 중지. 배터리 사용 시 해시레이트는 보통 훨씬 낮음) |
 | `--allow-sleep` | 채굴 중에도 유휴 타이머에 따라 절전 모드 허용(기본값: GPU가 채굴하는 동안 절전하지 않음. 화면은 꺼질 수 있음) |
-| `--oc` `{off,eco,boost}` | GPU 클럭과 전력 제한: off(기본값)는 변경하지 않습니다. eco는 와트당 최고 해시레이트를 찾습니다(코어 전압, 전력 제한, 코인에 필요 없는 클럭을 낮춤). boost는 최고 해시레이트를 찾습니다(효과가 있고 결과가 정확한 동안 코어 클럭을 높임). 전력 제한과 전압은 공장 출하 값을 넘지 않습니다. 현재 NVIDIA만 지원하며 관리자 권한(Windows는 세션마다 한 번 묻습니다) 또는 root가 필요합니다. 일시 정지, 감속, 종료 시 원래 설정으로 돌아갑니다 |
-| `--oc-replace` | --oc eco 또는 boost와 함께: 다른 프로그램(MSI Afterburner, HiveOS OC)이나 사용자가 클럭 또는 전력 제한을 바꾼 GPU는 공장 설정에서 시작합니다. 없으면 그 설정이 출발점입니다. 어느 쪽이든 채굴을 멈추면 그 설정으로 돌아갑니다 |
+| `--oc` `{off,eco,profit,boost}` | GPU 클럭과 전력 제한: off(기본값)는 변경하지 않습니다. eco는 와트당 최고 해시레이트를 찾습니다(코어 전압, 전력 제한, 코인에 필요 없는 클럭을 낮춤). profit은 작동 클럭부터 아래로 설정을 측정해 전기 요금을 뺀 수익이 가장 큰 설정으로 실행합니다(--power-price; 최근 6시간 가격으로 6시간마다 확인하고 3% 이상 나을 때만 바꿈; 모든 설정이 손해인 동안 일시 중지). boost는 최고 해시레이트를 찾습니다(효과가 있고 결과가 정확한 동안 코어 클럭을 높임). 전력 제한과 전압은 공장 출하 값을 넘지 않습니다. 현재 NVIDIA만 지원하며 관리자 권한(Windows는 세션마다 한 번 묻습니다) 또는 root가 필요합니다. 일시 정지, 감속, 종료 시 원래 설정으로 돌아갑니다 |
+| `--oc-replace` | --oc eco, profit 또는 boost와 함께: 다른 프로그램(MSI Afterburner, HiveOS OC)이나 사용자가 클럭 또는 전력 제한을 바꾼 GPU는 공장 설정에서 시작합니다. 없으면 그 설정이 출발점입니다. 어느 쪽이든 채굴을 멈추면 그 설정으로 돌아갑니다 |
+| `--oc-search-while-drawing` | --oc와 함께: 다른 프로그램이 GPU에서 그리는 동안(모니터, 원격 데스크톱)에도 설정을 찾습니다. 기본적으로는 그리기가 측정을 왜곡하므로 끝날 때까지 기다립니다 |
+| `--power-price` `PRICE` | --oc profit와 함께: kWh당 전기 요금(--power-currency 통화). 없으면 profit 모드는 eco처럼 와트당 해시레이트가 가장 높은 설정으로 실행합니다 |
+| `--power-currency` `CODE` | --power-price의 통화(기본값 USD, 그 외는 공개된 일일 환율로 환산) |
+| `--fan-target` `C` | 채굴 중 팬 속도를 설정해 각 GPU를 이 온도 근처로 유지합니다(50..85 C). 뜨거우면 즉시 빠르게, 식으면 잠시 후 느리게, 목표 근처에서는 바꾸지 않습니다. 기본값은 꺼짐(드라이버나 다른 프로그램이 팬을 제어). 현재 NVIDIA만 지원, 관리자 권한(Windows가 세션당 한 번 묻습니다) 또는 root 필요. GPU가 채굴을 멈추면 팬은 이전 제어로 돌아갑니다. 팬을 직접 제어하는 프로그램(MSI Afterburner)이 있으면 꺼집니다 |
+| `--fan-min` `PERCENT` | --fan-target와 함께: 최저 팬 속도(%)(기본값 0: 드라이버가 허용하는 최저값) |
 | `--oc-reset` | 모든 GPU에서 --oc가 찾은 설정과 실패 기록을 보여 주고 확인한 뒤 지웁니다. 다음 --oc 실행에서 다시 찾습니다. GPU 설정 자체는 바뀌지 않습니다. 먼저 채굴을 멈추세요. Linux에서는 --oc처럼 root로 실행합니다 |
 | `--api-port` `API_PORT` | 로컬 읽기 전용 JSON API 포트(기본값 4280, 사용 중이면 자동 선택) |
 | `--api-endpoint-file` `PATH` | 로컬 API에 할당된 포트와 세션 ID를 이 파일에 기록 |
@@ -320,7 +328,7 @@ curl -s http://127.0.0.1:4280/api/v1/summary
 ```
 
 ```json
-{"api_version":1,"product":"LiteMiner","version":"0.8.0","algorithm":"quantus","uptime_seconds":180.4,
+{"api_version":1,"product":"LiteMiner","version":"0.9.0","algorithm":"quantus","uptime_seconds":180.4,
  "health":"ok","devices":1,"device_states":{"mining":1},"rate":518.6,"unit":"MH/s","rate_window_seconds":60,
  "shares":{"accepted":2,"rejected":0,"submitted":2,"lost_unacknowledged":0,"discarded_stale":0,"verification_rejected":0,"pending":0},
  "max_temperature_c":64,"power_w":196.0,"pools":["qtc.kryptex.network:8049"]}
@@ -332,7 +340,7 @@ API는 루프백 인터페이스에서만 수신하고(`--api-bind`는 `127.0.0.
 
 ## GPU와 해시레이트
 
-LiteMiner 0.8.0 및 최근 빌드가 69개 GPU 모델에서 낸 실제 결과입니다. `?`는 아직 그 조합을 측정하지 않았다는 뜻이지, 동작하지 않는다는 뜻이 아닙니다.
+LiteMiner 0.9.0 및 최근 빌드가 70개 GPU 모델에서 낸 실제 결과입니다. `?`는 아직 그 조합을 측정하지 않았다는 뜻이지, 동작하지 않는다는 뜻이 아닙니다.
 
 #### GeForce와 TITAN
 
@@ -345,7 +353,7 @@ LiteMiner 0.8.0 및 최근 빌드가 69개 GPU 모델에서 낸 실제 결과입
 | RTX 5070 Ti | 223.7 | 893.7 | 2026-11 |
 | RTX 5060 | 91.2 | 374.1 | 2026-11 |
 | RTX 5060 Ti | 109.4 | 448.3 | 2026-11 |
-| RTX 4090 | 363.7 | 1476.4 | 2026-11 |
+| RTX 4090 | 363.7 | 1476.4 | 2026-12 |
 | RTX 4080 | 229.8 | 904.9 | 2026-11 |
 | RTX 4080 SUPER | 235.4 | 930.8 | 2026-11 |
 | RTX 4070 | 139.8 | 551.3 | 2026-11 |
@@ -402,6 +410,7 @@ LiteMiner 0.8.0 및 최근 빌드가 69개 GPU 모델에서 낸 실제 결과입
 |---|---:|---:|---|
 | A10 | 92.8 | 396.6 | 2026-11 |
 | A100 PCIe | 194.7 | 404.8 | 2026-10 |
+| A100 SXM4 | 237.8 | 602.0 | 2026-12 |
 | Quadro P4000 | 6.12 | 47.5 | 2026-11 |
 | RTX A2000 | 31.9 | 146.7 | 2026-10 |
 | RTX A4000 | 80.1 | 313.7 | 2026-11 |
