@@ -12,7 +12,7 @@
 <a href="#gpu-và-hashrate"><img alt="GPUs" src="https://img.shields.io/badge/GPU-NVIDIA%20%7C%20AMD-76b900?logo=nvidia&logoColor=white"></a>
 <a href="#coin-thuật-toán-và-phí-nhà-phát-triển"><img alt="Coins" src="https://img.shields.io/badge/coins-PRL%20%7C%20QTC-e8a33d"></a>
 <a href="#coin-thuật-toán-và-phí-nhà-phát-triển"><img alt="Dev fee" src="https://img.shields.io/badge/dev%20fee-2%25-555555"></a>
-<a href="https://www.virustotal.com/gui/file/7d3f9bca12ed1a0be672158e55cf06d28662f6be6bdd1577563b4f8647267eef"><img alt="VirusTotal" src="https://img.shields.io/badge/VirusTotal-report-394eff?logo=virustotal&logoColor=white"></a>
+<a href="https://www.virustotal.com/gui/file/bf030ef0766274f5fda61d354c392d3655ed438e714aa87b329009c9cde419ee"><img alt="VirusTotal" src="https://img.shields.io/badge/VirusTotal-report-394eff?logo=virustotal&logoColor=white"></a>
 <a href="#hỗ-trợ"><img alt="Support" src="https://img.shields.io/badge/support-lmsupp%40proton.me-6d4aff?logo=protonmail&logoColor=white"></a>
 <a href="https://t.me/liteminergpu"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-%40liteminergpu-26A5E4?logo=telegram&logoColor=white"></a>
 <a href="https://discord.com/users/1572214196995624980"><img alt="Discord" src="https://img.shields.io/badge/Discord-liteminer.support-5865F2?logo=discord&logoColor=white"></a>
@@ -70,11 +70,11 @@ Và vài điều bạn sẽ không bao giờ phải bận tâm:
 
 ### Windows
 
-1. [Tải bản phát hành mới nhất](https://github.com/liteminergpu/liteminer/releases/download/v0.9.1/LiteMiner-0.9.1-windows-x64-portable.zip) (`LiteMiner-0.9.1-windows-x64-portable.zip`).
+1. [Tải bản phát hành mới nhất](https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/LiteMiner-0.9.2-windows-x64-portable.zip) (`LiteMiner-0.9.2-windows-x64-portable.zip`).
 2. Giải nén vào thư mục bất kỳ.
 3. Mở **`LiteMiner-GUI.exe`**. Trợ lý thiết lập sẽ dẫn bạn qua các bước còn lại.
 
-Hoặc chỉ tải [`LiteMiner-GUI.exe`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.1/LiteMiner-GUI.exe): cùng ứng dụng máy tính trong một tệp, chạy ngay không cần giải nén.
+Hoặc chỉ tải [`LiteMiner-GUI.exe`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/LiteMiner-GUI.exe): cùng ứng dụng máy tính trong một tệp, chạy ngay không cần giải nén.
 
 Thích dòng lệnh hơn? Nhập ví của bạn (và pool, nếu bạn dùng pool khác) ở đầu tệp `start_LiteMiner_pearl.bat` hoặc `start_LiteMiner_quantus.bat` rồi chạy tệp đó, hoặc khởi động trình đào trực tiếp:
 
@@ -86,7 +86,7 @@ LiteMiner.exe -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLE
 Hoặc tải về, giải nén và khởi động chỉ bằng một lệnh PowerShell:
 
 ```powershell
-irm https://github.com/liteminergpu/liteminer/releases/download/v0.9.1/LiteMiner-0.9.1-windows-x64-portable.zip -OutFile LiteMiner.zip; Expand-Archive LiteMiner.zip .; .\LiteMiner-0.9.1-windows-x64\LiteMiner-GUI.exe
+irm https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/LiteMiner-0.9.2-windows-x64-portable.zip -OutFile LiteMiner.zip; Expand-Archive LiteMiner.zip .; .\LiteMiner-0.9.2-windows-x64\LiteMiner-GUI.exe
 ```
 
 Yêu cầu: Windows 10 hoặc 11 (x64) và driver đồ họa mới nhất. Ứng dụng giao diện cần Windows 10 phiên bản 1809 trở lên; trình đào dòng lệnh (`LiteMiner.exe` và các tệp `.bat`) chạy trên mọi Windows 10 x64.
@@ -101,13 +101,13 @@ Cách nhanh nhất: một lệnh duy nhất tải về, giải nén và bắt đ
 Pearl:
 
 ```bash
-curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.9.1/LiteMiner-0.9.1-linux-x64-portable.tar.gz | tar -xz && cd LiteMiner-0.9.1-linux-x64 && ./LiteMiner -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
+curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/LiteMiner-0.9.2-linux-x64-portable.tar.gz | tar -xz && cd LiteMiner-0.9.2-linux-x64 && ./LiteMiner -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
 ```
 
 Quantus:
 
 ```bash
-curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.9.1/LiteMiner-0.9.1-linux-x64-portable.tar.gz | tar -xz && cd LiteMiner-0.9.1-linux-x64 && ./LiteMiner -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLET -w rig1
+curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/LiteMiner-0.9.2-linux-x64-portable.tar.gz | tar -xz && cd LiteMiner-0.9.2-linux-x64 && ./LiteMiner -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLET -w rig1
 ```
 
 Cùng thư mục đó có ứng dụng giao diện: `./LiteMiner-GUI`.
@@ -116,20 +116,20 @@ Gói cho các bản phân phối khác nhau:
 
 ```bash
 # Debian, Ubuntu, Linux Mint, Pop!_OS
-wget https://github.com/liteminergpu/liteminer/releases/download/v0.9.1/liteminer_0.9.1_amd64.deb https://github.com/liteminergpu/liteminer/releases/download/v0.9.1/liteminer-gui_0.9.1_amd64.deb
-sudo apt install ./liteminer_0.9.1_amd64.deb ./liteminer-gui_0.9.1_amd64.deb
+wget https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/liteminer_0.9.2_amd64.deb https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/liteminer-gui_0.9.2_amd64.deb
+sudo apt install ./liteminer_0.9.2_amd64.deb ./liteminer-gui_0.9.2_amd64.deb
 ```
 
 ```bash
 # Fedora, RHEL, AlmaLinux, Rocky Linux (openSUSE: sudo zypper install ...)
-sudo dnf install https://github.com/liteminergpu/liteminer/releases/download/v0.9.1/liteminer-0.9.1-1.x86_64.rpm https://github.com/liteminergpu/liteminer/releases/download/v0.9.1/liteminer-gui-0.9.1-1.x86_64.rpm
+sudo dnf install https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/liteminer-0.9.2-1.x86_64.rpm https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/liteminer-gui-0.9.2-1.x86_64.rpm
 ```
 
 ```bash
 # Flatpak
-wget https://github.com/liteminergpu/liteminer/releases/download/v0.9.1/LiteMiner-0.9.1.flatpak
+wget https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/LiteMiner-0.9.2.flatpak
 flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
-flatpak install --user ./LiteMiner-0.9.1.flatpak
+flatpak install --user ./LiteMiner-0.9.2.flatpak
 flatpak run org.liteminer.LiteMiner
 ```
 
@@ -148,7 +148,7 @@ Tạo Flight Sheet: **Coin**: coin của bạn, **Wallet**: ví của bạn, **P
 | Trường | Giá trị |
 |---|---|
 | Miner name | `liteminer` (tự điền từ URL) |
-| Installation URL | `https://github.com/liteminergpu/liteminer/releases/download/v0.9.1/liteminer-0.9.1.tar.gz` |
+| Installation URL | `https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/liteminer-0.9.2.tar.gz` |
 | Hash algorithm | `pearlhash` hoặc `quantus` |
 | Wallet and worker template | `%WAL%.%WORKER_NAME%` hoặc `%WAL%/%WORKER_NAME%` |
 | Pool URL | `stratum+ssl://prl.kryptex.network:8048` (Pearl) hoặc `stratum+ssl://qtc.kryptex.network:8049` (Quantus) |
@@ -163,38 +163,38 @@ Docker cần máy chủ Linux (hoặc Windows có Docker Desktop và WSL 2) đã
 
 ```bash
 docker run -d --name liteminer --gpus all --restart unless-stopped -v liteminer-data:/data \
-  liteminer/liteminer:0.9.1 -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
+  liteminer/liteminer:0.9.2 -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
 docker logs -f liteminer
 ```
 
 Thay cho tùy chọn, container cũng nhận các biến môi trường `LITEMINER_ALGORITHM`, `LITEMINER_POOL`, `LITEMINER_WALLET`, `LITEMINER_WORKER`, `LITEMINER_PASSWORD` và `LITEMINER_DEVICES`. Hãy giữ volume `/data`: nó lưu nhật ký và kết quả tinh chỉnh của từng GPU, nên khi khởi động lại không phải tinh chỉnh lại. `docker stop -t 60 liteminer` cho mỗi GPU hoàn tất phần việc hiện tại.
 
-Trên dịch vụ GPU đám mây, chọn image `liteminer/liteminer:0.9.1` và đặt `LITEMINER_ALGORITHM`, `LITEMINER_POOL`, `LITEMINER_WALLET` trong biến môi trường của template. Hoặc dùng bất kỳ image Ubuntu nào có CUDA (ví dụ `nvidia/cuda:12.4.1-base-ubuntu22.04`) với script khởi động (on-start script) sau:
+Trên dịch vụ GPU đám mây, chọn image `liteminer/liteminer:0.9.2` và đặt `LITEMINER_ALGORITHM`, `LITEMINER_POOL`, `LITEMINER_WALLET` trong biến môi trường của template. Hoặc dùng bất kỳ image Ubuntu nào có CUDA (ví dụ `nvidia/cuda:12.4.1-base-ubuntu22.04`) với script khởi động (on-start script) sau:
 
 ```bash
 apt-get update && apt-get install -y --no-install-recommends ca-certificates curl
-curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.9.1/LiteMiner-0.9.1-linux-x64-portable.tar.gz | tar -xz -C /opt
-cd /opt/LiteMiner-0.9.1-linux-x64 && nohup ./LiteMiner -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLET -w cloud1 > /var/log/liteminer.log 2>&1 &
+curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/LiteMiner-0.9.2-linux-x64-portable.tar.gz | tar -xz -C /opt
+cd /opt/LiteMiner-0.9.2-linux-x64 && nohup ./LiteMiner -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLET -w cloud1 > /var/log/liteminer.log 2>&1 &
 ```
 
 Tất cả GPU của instance sẽ cùng đào. Theo dõi nhật ký bằng `tail -f /var/log/liteminer.log`. Máy chủ thuê thường được thiết kế để chạy nóng: nếu nhà cung cấp kiểm soát nhiệt độ, `--thermal off` để việc đó cho họ.
 
 ## Tải về và tổng kiểm tra
 
-Mọi tệp của bản 0.9.1 đều có trên [trang phát hành](https://github.com/liteminergpu/liteminer/releases/latest). Để đối chiếu tệp tải về với `SHA256SUMS.txt`, chạy `certutil -hashfile TỆP SHA256` trên Windows hoặc `sha256sum -c --ignore-missing SHA256SUMS.txt` trên Linux.
+Mọi tệp của bản 0.9.2 đều có trên [trang phát hành](https://github.com/liteminergpu/liteminer/releases/latest). Để đối chiếu tệp tải về với `SHA256SUMS.txt`, chạy `certutil -hashfile TỆP SHA256` trên Windows hoặc `sha256sum -c --ignore-missing SHA256SUMS.txt` trên Linux.
 
 | Nền tảng | Tệp | Dung lượng | SHA-256 | Quét |
 |---|---|---:|---|---|
-| Windows x64 (bản di động) | [`LiteMiner-0.9.1-windows-x64-portable.zip`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.1/LiteMiner-0.9.1-windows-x64-portable.zip) | 119.8 MB | <sub>`7d3f9bca12ed1a0be672158e55cf06d28662f6be6bdd1577563b4f8647267eef`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/7d3f9bca12ed1a0be672158e55cf06d28662f6be6bdd1577563b4f8647267eef) |
-| Windows x64 (chỉ ứng dụng máy tính) | [`LiteMiner-GUI.exe`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.1/LiteMiner-GUI.exe) | 133.8 MB | <sub>`da6df1d908c9506ccc1b706c76232f08631bbad46f6bc1e3ab1b2873c3f686fd`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/da6df1d908c9506ccc1b706c76232f08631bbad46f6bc1e3ab1b2873c3f686fd) |
-| Linux x64 | [`LiteMiner-0.9.1-linux-x64-portable.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.1/LiteMiner-0.9.1-linux-x64-portable.tar.gz) | 116.1 MB | <sub>`5ba58404493e86857be5229413b5576e8632ef04f7ad90a40df9d1ea8d75c806`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/5ba58404493e86857be5229413b5576e8632ef04f7ad90a40df9d1ea8d75c806) |
-| HiveOS | [`liteminer-0.9.1.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.1/liteminer-0.9.1.tar.gz) | 34.2 MB | <sub>`898c89511be04d6e8bdc7a54878a3e4d0c4e1cdfa23f7e10eb61d389967f00f2`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/898c89511be04d6e8bdc7a54878a3e4d0c4e1cdfa23f7e10eb61d389967f00f2) |
-| Docker (build context) | [`LiteMiner-0.9.1-docker.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.1/LiteMiner-0.9.1-docker.tar.gz) | 34.2 MB | <sub>`8d00434f3d574b19b7ea9b559c6e6cc92252041273b9890376d097fb90fa02c3`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/8d00434f3d574b19b7ea9b559c6e6cc92252041273b9890376d097fb90fa02c3) |
-| Debian / Ubuntu | [`liteminer_0.9.1_amd64.deb`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.1/liteminer_0.9.1_amd64.deb) | 34.3 MB | <sub>`a193bbf73451f66af4f7809ee0275b424f08231222dd5dcc25099e5669f9444c`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/a193bbf73451f66af4f7809ee0275b424f08231222dd5dcc25099e5669f9444c) |
-| Debian / Ubuntu | [`liteminer-gui_0.9.1_amd64.deb`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.1/liteminer-gui_0.9.1_amd64.deb) | 47.8 MB | <sub>`0bb642ee8af453f4821dca0c554ba4ddfa1272aaf7a3cfa57cab01c06cc93e44`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/0bb642ee8af453f4821dca0c554ba4ddfa1272aaf7a3cfa57cab01c06cc93e44) |
-| Fedora / RHEL / openSUSE | [`liteminer-0.9.1-1.x86_64.rpm`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.1/liteminer-0.9.1-1.x86_64.rpm) | 28.0 MB | <sub>`94c5426912ab9ac5c4b681ceb76ca5369c2167952a2198556e6c7e1a253f01ec`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/94c5426912ab9ac5c4b681ceb76ca5369c2167952a2198556e6c7e1a253f01ec) |
-| Fedora / RHEL / openSUSE | [`liteminer-gui-0.9.1-1.x86_64.rpm`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.1/liteminer-gui-0.9.1-1.x86_64.rpm) | 32.8 MB | <sub>`aec5d6d6f799e74bb80752acb9b448d96d25ccc7809d47fc8408e080887035d3`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/aec5d6d6f799e74bb80752acb9b448d96d25ccc7809d47fc8408e080887035d3) |
-| Flatpak (mọi bản phân phối) | [`LiteMiner-0.9.1.flatpak`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.1/LiteMiner-0.9.1.flatpak) | 61.6 MB | <sub>`21900748b54a7251d0db902aa0f539c10f1d71aa2a9b15bd4c979d4b58f49d7e`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/21900748b54a7251d0db902aa0f539c10f1d71aa2a9b15bd4c979d4b58f49d7e) |
+| Windows x64 (bản di động) | [`LiteMiner-0.9.2-windows-x64-portable.zip`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/LiteMiner-0.9.2-windows-x64-portable.zip) | 120.2 MB | <sub>`bf030ef0766274f5fda61d354c392d3655ed438e714aa87b329009c9cde419ee`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/bf030ef0766274f5fda61d354c392d3655ed438e714aa87b329009c9cde419ee) |
+| Windows x64 (chỉ ứng dụng máy tính) | [`LiteMiner-GUI.exe`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/LiteMiner-GUI.exe) | 134.3 MB | <sub>`a8cd9413173616acf4975d381a2ce0ee0a7187095556c3325aaa73c20eac0655`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/a8cd9413173616acf4975d381a2ce0ee0a7187095556c3325aaa73c20eac0655) |
+| Linux x64 | [`LiteMiner-0.9.2-linux-x64-portable.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/LiteMiner-0.9.2-linux-x64-portable.tar.gz) | 116.3 MB | <sub>`28833647370a335009dff530559c47590442ed747511aa338b1ea1733a7f7961`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/28833647370a335009dff530559c47590442ed747511aa338b1ea1733a7f7961) |
+| HiveOS | [`liteminer-0.9.2.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/liteminer-0.9.2.tar.gz) | 34.2 MB | <sub>`8ee6f00ba5630155ae2e7dd07ded976046618844f5ef255d616b94294a9318ff`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/8ee6f00ba5630155ae2e7dd07ded976046618844f5ef255d616b94294a9318ff) |
+| Docker (build context) | [`LiteMiner-0.9.2-docker.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/LiteMiner-0.9.2-docker.tar.gz) | 34.2 MB | <sub>`614eda583453f8a0fa37cd2f050180d38c9e114ff639f4e707f29d0bae7d082f`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/614eda583453f8a0fa37cd2f050180d38c9e114ff639f4e707f29d0bae7d082f) |
+| Debian / Ubuntu | [`liteminer_0.9.2_amd64.deb`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/liteminer_0.9.2_amd64.deb) | 34.3 MB | <sub>`47eb799669477996d554de918ab689addea7a89c4f9c50c08187ce57e600049a`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/47eb799669477996d554de918ab689addea7a89c4f9c50c08187ce57e600049a) |
+| Debian / Ubuntu | [`liteminer-gui_0.9.2_amd64.deb`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/liteminer-gui_0.9.2_amd64.deb) | 47.9 MB | <sub>`52bff966fd2ee7db93a1c87837f296ab47b31b51f93a300659a4028433cbdf63`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/52bff966fd2ee7db93a1c87837f296ab47b31b51f93a300659a4028433cbdf63) |
+| Fedora / RHEL / openSUSE | [`liteminer-0.9.2-1.x86_64.rpm`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/liteminer-0.9.2-1.x86_64.rpm) | 28.0 MB | <sub>`571ea09f754b8a969d2dbad2a3d0c21ee902a9b3715e4a96d7e1c4b7a88814a3`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/571ea09f754b8a969d2dbad2a3d0c21ee902a9b3715e4a96d7e1c4b7a88814a3) |
+| Fedora / RHEL / openSUSE | [`liteminer-gui-0.9.2-1.x86_64.rpm`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/liteminer-gui-0.9.2-1.x86_64.rpm) | 32.9 MB | <sub>`303953ada08c68f80828aaabc604171c8eeb84466072a5765d2a5980ac2536af`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/303953ada08c68f80828aaabc604171c8eeb84466072a5765d2a5980ac2536af) |
+| Flatpak (mọi bản phân phối) | [`LiteMiner-0.9.2.flatpak`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/LiteMiner-0.9.2.flatpak) | 61.7 MB | <sub>`2d0b86490a12978840ebafcf6b8615c1e73e4f8af082349ffbcadbb029200385`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/2d0b86490a12978840ebafcf6b8615c1e73e4f8af082349ffbcadbb029200385) |
 
 > [!IMPORTANT]
 > Phần mềm diệt virus đánh dấu gần như mọi trình đào là "chương trình có thể không mong muốn" hoặc "trình đào coin". Đây là một loại phần mềm, không phải một mối đe dọa cụ thể, vì vậy các báo cáo VirusTotal được dẫn công khai ở trên. Chỉ tải LiteMiner từ trang này và đối chiếu tổng kiểm tra. Nếu Windows Defender xóa tệp, hãy thêm thư mục LiteMiner vào danh sách loại trừ của nó. Smart App Control của Windows 11, nếu đang bật, sẽ chặn các chương trình không có chữ ký của nhà phát hành, kể cả LiteMiner, và không có nút "Vẫn chạy"; khi đó LiteMiner chỉ chạy được khi tắt tính năng này (Bảo mật Windows → Kiểm soát ứng dụng và trình duyệt).
@@ -329,7 +329,7 @@ curl -s http://127.0.0.1:4280/api/v1/summary
 ```
 
 ```json
-{"api_version":1,"product":"LiteMiner","version":"0.9.1","algorithm":"quantus","uptime_seconds":180.4,
+{"api_version":1,"product":"LiteMiner","version":"0.9.2","algorithm":"quantus","uptime_seconds":180.4,
  "health":"ok","devices":1,"device_states":{"mining":1},"rate":518.6,"unit":"MH/s","rate_window_seconds":60,
  "shares":{"accepted":2,"rejected":0,"submitted":2,"lost_unacknowledged":0,"discarded_stale":0,"verification_rejected":0,"pending":0},
  "max_temperature_c":64,"power_w":196.0,"pools":["qtc.kryptex.network:8049"]}
@@ -341,7 +341,7 @@ API chỉ lắng nghe trên giao diện loopback (`--api-bind` nhận `127.0.0.1
 
 ## GPU và hashrate
 
-Kết quả thật của LiteMiner 0.9.1 và các bản dựng gần đây trên 70 mẫu GPU. Dấu `?` nghĩa là chúng tôi chưa đo tổ hợp đó, không phải là nó không chạy được.
+Kết quả thật của LiteMiner 0.9.2 và các bản dựng gần đây trên 70 mẫu GPU. Dấu `?` nghĩa là chúng tôi chưa đo tổ hợp đó, không phải là nó không chạy được.
 
 #### GeForce và TITAN
 
