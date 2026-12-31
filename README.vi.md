@@ -2,7 +2,7 @@
 
 <p align="center"><img src="assets/banner.png" width="880" alt="LiteMiner. Light, yet fast."></p>
 
-<p align="center"><b>Cách đơn giản để đào Pearl (PRL) và Quantus (QTC) bằng GPU NVIDIA và AMD.</b></p>
+<p align="center"><b>Cách đơn giản để đào Pearl, Quantus và các coin khác bằng GPU NVIDIA và AMD, cùng Monero trên bộ xử lý.</b></p>
 
 <p align="center">
 <a href="https://github.com/liteminergpu/liteminer/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/liteminergpu/liteminer?label=release&color=6b5bff"></a>
@@ -10,9 +10,9 @@
 <a href="https://hub.docker.com/r/liteminer/liteminer"><img alt="Docker pulls" src="https://img.shields.io/docker/pulls/liteminer/liteminer?logo=docker&logoColor=white"></a>
 <a href="#bắt-đầu-nhanh"><img alt="Platforms" src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20HiveOS-0a7bbb"></a>
 <a href="#gpu-và-hashrate"><img alt="GPUs" src="https://img.shields.io/badge/GPU-NVIDIA%20%7C%20AMD-76b900?logo=nvidia&logoColor=white"></a>
-<a href="#coin-thuật-toán-và-phí-nhà-phát-triển"><img alt="Coins" src="https://img.shields.io/badge/coins-PRL%20%7C%20QTC-e8a33d"></a>
+<a href="#coin-thuật-toán-và-phí-nhà-phát-triển"><img alt="Coins" src="https://img.shields.io/badge/coins-PRL%20%7C%20QTC%20%7C%20Z0%20%7C%20qhash%20%7C%20NOID%20%7C%20TRAI%20%7C%20XMR-e8a33d"></a>
 <a href="#coin-thuật-toán-và-phí-nhà-phát-triển"><img alt="Dev fee" src="https://img.shields.io/badge/dev%20fee-2%25-555555"></a>
-<a href="https://www.virustotal.com/gui/file/bf030ef0766274f5fda61d354c392d3655ed438e714aa87b329009c9cde419ee"><img alt="VirusTotal" src="https://img.shields.io/badge/VirusTotal-report-394eff?logo=virustotal&logoColor=white"></a>
+<a href="https://www.virustotal.com/gui/file/ad3ca983d3d5ecca1f5dbb04d5418526006c58143113fff3db8adce4364b6ac3"><img alt="VirusTotal" src="https://img.shields.io/badge/VirusTotal-report-394eff?logo=virustotal&logoColor=white"></a>
 <a href="#hỗ-trợ"><img alt="Support" src="https://img.shields.io/badge/support-lmsupp%40proton.me-6d4aff?logo=protonmail&logoColor=white"></a>
 <a href="https://t.me/liteminergpu"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-%40liteminergpu-26A5E4?logo=telegram&logoColor=white"></a>
 <a href="https://discord.com/users/1572214196995624980"><img alt="Discord" src="https://img.shields.io/badge/Discord-liteminer.support-5865F2?logo=discord&logoColor=white"></a>
@@ -46,7 +46,8 @@ LiteMiner là phần mềm đào mà bạn luôn mong muốn: thuật toán mớ
 <details>
 <summary><b>Thêm ảnh chụp: trợ lý thiết lập và phần cài đặt</b></summary>
 <br>
-<p align="center"><img src="assets/gui-wizard-vi.png" width="49%" alt="Trợ lý thiết lập"> <img src="assets/gui-settings-vi.png" width="49%" alt="Cài đặt"></p>
+<p align="center"><img src="assets/gui-wizard-vi.png" width="49%" alt="Trợ lý thiết lập"> <img src="assets/gui-settings-vi.png" width="49%" alt="Cài đặt: coin của card đồ họa"></p>
+<p align="center"><img src="assets/gui-processor-vi.png" width="49%" alt="Cài đặt: coin của bộ xử lý"> <img src="assets/gui-cards-vi.png" width="49%" alt="Cài đặt: xung nhịp và công suất của card đồ họa"></p>
 </details>
 
 ## Điểm nổi bật
@@ -55,13 +56,19 @@ LiteMiner là phần mềm đào mà bạn luôn mong muốn: thuật toán mớ
 
 **2. Nhanh, với những con số trung thực.** Mỗi kiến trúc GPU có thiết lập dựng sẵn riêng, và với Pearl, trình đào còn có thể tinh chỉnh thêm cho chính card của bạn. Sau mỗi thay đổi, chúng tôi đo lại tốc độ trên GPU của mình và GPU thuê. [Bảng hashrate](#gpu-và-hashrate) cho thấy những gì LiteMiner thực sự đạt được trên từng card đã thử: chỉ có số đo thật, không ước tính và không làm tròn lên.
 
-**3. Những tính năng bạn còn thiếu.** Đào coin đang mang lại nhiều tiền nhất và tự động chuyển khi coin kia trở nên có lợi hơn. Trình đào tự nhận ra khi bạn mở game hoặc dùng GPU vào việc khác, rồi giảm tải để không làm phiền bạn. Tạm dừng khi chạy bằng pin, chỉ chặn chế độ ngủ trong lúc đào, bảo vệ GPU khỏi quá nhiệt, tự phục hồi sau sự cố pool và mạng, và còn nhiều nữa. Mỗi tính năng đều được thiết lập chỉ bằng một cú nhấp.
+**3. Những tính năng bạn còn thiếu.** Đào coin đang mang lại nhiều tiền nhất và tự động chuyển khi một coin khác trở nên có lợi hơn. Trình đào tự nhận ra khi bạn mở game hoặc dùng GPU vào việc khác, rồi giảm tải để không làm phiền bạn. Tạm dừng khi chạy bằng pin, chỉ chặn chế độ ngủ trong lúc đào, bảo vệ GPU khỏi quá nhiệt, tự phục hồi sau sự cố pool và mạng, và còn nhiều nữa. Mỗi tính năng đều được thiết lập chỉ bằng một cú nhấp.
 
 Và vài điều bạn sẽ không bao giờ phải bận tâm:
 
-- **Boost và Eco cho GPU, nếu bạn muốn.** LiteMiner có thể tự điều chỉnh card cho bạn: *Boost* tìm hashrate cao nhất, *Eco* tìm hashrate trên mỗi watt cao nhất, giúp card chạy mát và êm hơn. Thiết lập được thay đổi từng bước nhỏ, kết quả được kiểm tra, và khi có dấu hiệu sự cố đầu tiên LiteMiner lùi lại một bước. Giới hạn công suất và điện áp không bao giờ vượt giá trị xuất xưởng, và thiết lập của riêng bạn được khôi phục ngay khi việc đào tạm dừng hoặc dừng lại. Khi bạn chưa bật, thiết lập của card giữ nguyên, và undervolt hay giới hạn công suất từ công cụ của bạn vẫn hoạt động. Hiện dành cho GPU NVIDIA.
+- **Tinh chỉnh GPU thay cho bạn.** Hãy chọn mục tiêu, LiteMiner sẽ tự tìm thiết lập cho card của bạn:
+  - **Lợi nhuận (trong ứng dụng: Lợi nhuận tối đa): nhiều tiền nhất sau khi trừ tiền điện.** *Boost* không xét đến giá điện, *Eco* không xét đến giá coin. *Lợi nhuận* tính cả hai. Nghe có vẻ lạ, nhưng *Eco* không phải lúc nào cũng là chế độ có lãi nhất: để kiếm được nhiều hơn sau khi trừ tiền điện, thường phải chấp nhận hiệu suất kém đi một chút, vì phần hashrate tăng thêm mang lại nhiều hơn chi phí của phần điện tăng thêm. LiteMiner đo hashrate và điện năng tiêu thụ của chính card bạn ở nhiều thiết lập rồi dùng thiết lập kiếm được nhiều nhất. Cứ 6 giờ nó kiểm tra lại giá và chuyển sang thiết lập khác nếu thiết lập đó giờ kiếm được nhiều hơn. Khi chi phí đào cao hơn số tiền thu về, việc đào tạm dừng và tiếp tục ngay khi có lãi trở lại. Bạn chỉ cần nhập giá điện của mình. Rất ít trình đào có chế độ như vậy.
+  - **Boost (Hashrate tối đa): hashrate cao nhất** mà card có thể đạt trong giới hạn công suất xuất xưởng.
+  - **Eco (Êm và tiết kiệm): hashrate trên mỗi watt cao nhất.** Card chạy mát và êm hơn.
+  - **Ở mọi chế độ,** thiết lập được thay đổi từng bước nhỏ, kết quả được kiểm tra, và khi có dấu hiệu sự cố đầu tiên LiteMiner lùi lại một bước. Giới hạn công suất và điện áp không bao giờ vượt giá trị xuất xưởng, và thiết lập của riêng bạn được khôi phục ngay khi việc đào tạm dừng hoặc dừng lại. Khi bạn chưa chọn chế độ nào, thiết lập của card giữ nguyên, và undervolt hay giới hạn công suất từ công cụ của bạn vẫn hoạt động. Hiện dành cho GPU NVIDIA.
 - **Ba chế độ đào:** *Tốc độ tối đa*; *Tự động*: chạy hết tốc độ khi GPU rảnh và nhường GPU khi bạn cần; *Chỉ khi máy tính không được dùng*.
 - **Mỗi GPU một tiến trình.** Nếu một card gặp lỗi hoặc driver bị treo, chỉ card đó được khởi động lại chứ không phải cả máy đào.
+- **Mỗi card một coin phù hợp.** Trên máy có nhiều card đồ họa khác nhau, ứng dụng giao diện có thể đào hai coin cùng lúc, mỗi coin trên những card kiếm được nhiều hơn với coin đó.
+- **Bộ xử lý cũng đào được:** Monero, QRL, Tari và [các coin khác](#coin-thuật-toán-và-phí-nhà-phát-triển), song song với card đồ họa hoặc riêng lẻ. Ở chế độ *Tự động*, nó dùng ít luồng hơn khi bạn đang sử dụng máy.
 - **Kết nối pool bền bỉ:** TLS có xác minh chứng chỉ, tự động chọn máy chủ gần nhất, tối đa tám pool dự phòng, TCP thường ở nơi TLS bị chặn, proxy SOCKS5 và DNS over HTTPS.
 - **API cục bộ chỉ đọc** cho bảng điều khiển và script, cùng nhật ký dạng JSON khi cần.
 - **Mỗi share đều được kiểm tra trên CPU** trước khi gửi, nên lỗi tính toán của GPU không bao giờ biến thành share bị từ chối.
@@ -70,13 +77,13 @@ Và vài điều bạn sẽ không bao giờ phải bận tâm:
 
 ### Windows
 
-1. [Tải bản phát hành mới nhất](https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/LiteMiner-0.9.2-windows-x64-portable.zip) (`LiteMiner-0.9.2-windows-x64-portable.zip`).
+1. [Tải bản phát hành mới nhất](https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/LiteMiner-1.0.0-windows-x64-portable.zip) (`LiteMiner-1.0.0-windows-x64-portable.zip`).
 2. Giải nén vào thư mục bất kỳ.
 3. Mở **`LiteMiner-GUI.exe`**. Trợ lý thiết lập sẽ dẫn bạn qua các bước còn lại.
 
-Hoặc chỉ tải [`LiteMiner-GUI.exe`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/LiteMiner-GUI.exe): cùng ứng dụng máy tính trong một tệp, chạy ngay không cần giải nén.
+Hoặc chỉ tải [`LiteMiner-GUI.exe`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/LiteMiner-GUI.exe): cùng ứng dụng máy tính trong một tệp, chạy ngay không cần giải nén.
 
-Thích dòng lệnh hơn? Nhập ví của bạn (và pool, nếu bạn dùng pool khác) ở đầu tệp `start_LiteMiner_pearl.bat` hoặc `start_LiteMiner_quantus.bat` rồi chạy tệp đó, hoặc khởi động trình đào trực tiếp:
+Thích dòng lệnh hơn? Nhập ví của bạn (và pool, nếu bạn dùng pool khác) ở đầu tệp `start_LiteMiner_pearl.bat` hoặc `start_LiteMiner_quantus.bat` rồi chạy tệp đó. Các tệp này khởi động ở chế độ *Boost* và Windows sẽ hỏi quyền quản trị viên; nếu đặt `OC=off` ở đầu tệp, thiết lập của card giữ nguyên. Hoặc khởi động trình đào trực tiếp:
 
 ```bat
 LiteMiner.exe -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
@@ -86,13 +93,13 @@ LiteMiner.exe -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLE
 Hoặc tải về, giải nén và khởi động chỉ bằng một lệnh PowerShell:
 
 ```powershell
-irm https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/LiteMiner-0.9.2-windows-x64-portable.zip -OutFile LiteMiner.zip; Expand-Archive LiteMiner.zip .; .\LiteMiner-0.9.2-windows-x64\LiteMiner-GUI.exe
+irm https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/LiteMiner-1.0.0-windows-x64-portable.zip -OutFile LiteMiner.zip; Expand-Archive LiteMiner.zip .; .\LiteMiner-1.0.0-windows-x64\LiteMiner-GUI.exe
 ```
 
 Yêu cầu: Windows 10 hoặc 11 (x64) và driver đồ họa mới nhất. Ứng dụng giao diện cần Windows 10 phiên bản 1809 trở lên; trình đào dòng lệnh (`LiteMiner.exe` và các tệp `.bat`) chạy trên mọi Windows 10 x64.
 
 > [!TIP]
-> Chưa có ví? Một [tài khoản Kryptex](https://www.kryptex.com/register?ref=b629c482) miễn phí dùng được cho cả hai coin: nhập tên người dùng (`krxXXXXXX`) vào ô ví, và Kryptex sẽ trả bằng BTC hoặc USDT tùy bạn chọn.
+> Chưa có ví? Một [tài khoản Kryptex](https://www.kryptex.com/register?ref=b629c482) miễn phí dùng được cho Pearl, Quantus, Monero và Tari: nhập tên người dùng (`krxXXXXXX`) vào ô ví, và Kryptex sẽ trả bằng BTC hoặc USDT tùy bạn chọn.
 
 ### Linux
 
@@ -101,13 +108,13 @@ Cách nhanh nhất: một lệnh duy nhất tải về, giải nén và bắt đ
 Pearl:
 
 ```bash
-curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/LiteMiner-0.9.2-linux-x64-portable.tar.gz | tar -xz && cd LiteMiner-0.9.2-linux-x64 && ./LiteMiner -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
+curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/LiteMiner-1.0.0-linux-x64-portable.tar.gz | tar -xz && cd LiteMiner-1.0.0-linux-x64 && ./LiteMiner -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
 ```
 
 Quantus:
 
 ```bash
-curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/LiteMiner-0.9.2-linux-x64-portable.tar.gz | tar -xz && cd LiteMiner-0.9.2-linux-x64 && ./LiteMiner -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLET -w rig1
+curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/LiteMiner-1.0.0-linux-x64-portable.tar.gz | tar -xz && cd LiteMiner-1.0.0-linux-x64 && ./LiteMiner -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLET -w rig1
 ```
 
 Cùng thư mục đó có ứng dụng giao diện: `./LiteMiner-GUI`.
@@ -116,20 +123,20 @@ Gói cho các bản phân phối khác nhau:
 
 ```bash
 # Debian, Ubuntu, Linux Mint, Pop!_OS
-wget https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/liteminer_0.9.2_amd64.deb https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/liteminer-gui_0.9.2_amd64.deb
-sudo apt install ./liteminer_0.9.2_amd64.deb ./liteminer-gui_0.9.2_amd64.deb
+wget https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/liteminer_1.0.0_amd64.deb https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/liteminer-gui_1.0.0_amd64.deb
+sudo apt install ./liteminer_1.0.0_amd64.deb ./liteminer-gui_1.0.0_amd64.deb
 ```
 
 ```bash
 # Fedora, RHEL, AlmaLinux, Rocky Linux (openSUSE: sudo zypper install ...)
-sudo dnf install https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/liteminer-0.9.2-1.x86_64.rpm https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/liteminer-gui-0.9.2-1.x86_64.rpm
+sudo dnf install https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/liteminer-1.0.0-1.x86_64.rpm https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/liteminer-gui-1.0.0-1.x86_64.rpm
 ```
 
 ```bash
 # Flatpak
-wget https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/LiteMiner-0.9.2.flatpak
+wget https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/LiteMiner-1.0.0.flatpak
 flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
-flatpak install --user ./LiteMiner-0.9.2.flatpak
+flatpak install --user ./LiteMiner-1.0.0.flatpak
 flatpak run org.liteminer.LiteMiner
 ```
 
@@ -148,14 +155,14 @@ Tạo Flight Sheet: **Coin**: coin của bạn, **Wallet**: ví của bạn, **P
 | Trường | Giá trị |
 |---|---|
 | Miner name | `liteminer` (tự điền từ URL) |
-| Installation URL | `https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/liteminer-0.9.2.tar.gz` |
-| Hash algorithm | `pearlhash` hoặc `quantus` |
+| Installation URL | `https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/liteminer-1.0.0.tar.gz` |
+| Hash algorithm | `pearlhash`, `quantus`, `z0`, `qubitcoin`, `parano1d` hoặc `tenrai` |
 | Wallet and worker template | `%WAL%.%WORKER_NAME%` hoặc `%WAL%/%WORKER_NAME%` |
 | Pool URL | `stratum+ssl://prl.kryptex.network:8048` (Pearl) hoặc `stratum+ssl://qtc.kryptex.network:8049` (Quantus) |
 | Pass | `x` |
 | Extra config arguments | không bắt buộc, ví dụ `--devices 0,2` hoặc `--thermal off` |
 
-Áp dụng Flight Sheet cho máy đào. Mọi GPU đào dưới tên worker của bạn (thêm `--worker-per-gpu` vào Extra config arguments thì mỗi GPU là một worker riêng `<worker>_gpuN`), Hive hiển thị hashrate của từng GPU, còn thiết lập ép xung vẫn nằm trong hồ sơ OC của Hive: LiteMiner không bao giờ động tới. Nhật ký: `/var/log/miner/custom/liteminer.log`; console: lệnh `miner` trong shell của Hive. Chỉ Pool URL đầu tiên được dùng; với địa chỉ không có `stratum+ssl://` hay `stratum+tcp://`, TLS được tự động nhận biết. Extra config arguments có thể viết nhiều dòng.
+Áp dụng Flight Sheet cho máy đào. Mọi GPU đào dưới tên worker của bạn (thêm `--worker-per-gpu` vào Extra config arguments thì mỗi GPU là một worker riêng `<worker>_gpuN`), Hive hiển thị hashrate của từng GPU, còn thiết lập ép xung vẫn nằm trong hồ sơ OC của Hive: LiteMiner không động tới, trừ khi bạn thêm `--oc` hoặc `--fan-target`. Nhật ký: `/var/log/miner/custom/liteminer.log`; console: lệnh `miner` trong shell của Hive. Chỉ Pool URL đầu tiên được dùng; với địa chỉ không có `stratum+ssl://` hay `stratum+tcp://`, TLS được tự động nhận biết. Extra config arguments có thể viết nhiều dòng.
 
 ### Docker và thuê GPU (Vast.ai, Clore.ai, RunPod và các dịch vụ GPU đám mây khác)
 
@@ -163,38 +170,38 @@ Docker cần máy chủ Linux (hoặc Windows có Docker Desktop và WSL 2) đã
 
 ```bash
 docker run -d --name liteminer --gpus all --restart unless-stopped -v liteminer-data:/data \
-  liteminer/liteminer:0.9.2 -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
+  liteminer/liteminer:1.0.0 -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
 docker logs -f liteminer
 ```
 
 Thay cho tùy chọn, container cũng nhận các biến môi trường `LITEMINER_ALGORITHM`, `LITEMINER_POOL`, `LITEMINER_WALLET`, `LITEMINER_WORKER`, `LITEMINER_PASSWORD` và `LITEMINER_DEVICES`. Hãy giữ volume `/data`: nó lưu nhật ký và kết quả tinh chỉnh của từng GPU, nên khi khởi động lại không phải tinh chỉnh lại. `docker stop -t 60 liteminer` cho mỗi GPU hoàn tất phần việc hiện tại.
 
-Trên dịch vụ GPU đám mây, chọn image `liteminer/liteminer:0.9.2` và đặt `LITEMINER_ALGORITHM`, `LITEMINER_POOL`, `LITEMINER_WALLET` trong biến môi trường của template. Hoặc dùng bất kỳ image Ubuntu nào có CUDA (ví dụ `nvidia/cuda:12.4.1-base-ubuntu22.04`) với script khởi động (on-start script) sau:
+Trên dịch vụ GPU đám mây, chọn image `liteminer/liteminer:1.0.0` và đặt `LITEMINER_ALGORITHM`, `LITEMINER_POOL`, `LITEMINER_WALLET` trong biến môi trường của template. Hoặc dùng bất kỳ image Ubuntu nào có CUDA (ví dụ `nvidia/cuda:12.4.1-base-ubuntu22.04`) với script khởi động (on-start script) sau:
 
 ```bash
 apt-get update && apt-get install -y --no-install-recommends ca-certificates curl
-curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/LiteMiner-0.9.2-linux-x64-portable.tar.gz | tar -xz -C /opt
-cd /opt/LiteMiner-0.9.2-linux-x64 && nohup ./LiteMiner -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLET -w cloud1 > /var/log/liteminer.log 2>&1 &
+curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/LiteMiner-1.0.0-linux-x64-portable.tar.gz | tar -xz -C /opt
+cd /opt/LiteMiner-1.0.0-linux-x64 && nohup ./LiteMiner -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLET -w cloud1 > /var/log/liteminer.log 2>&1 &
 ```
 
 Tất cả GPU của instance sẽ cùng đào. Theo dõi nhật ký bằng `tail -f /var/log/liteminer.log`. Máy chủ thuê thường được thiết kế để chạy nóng: nếu nhà cung cấp kiểm soát nhiệt độ, `--thermal off` để việc đó cho họ.
 
 ## Tải về và tổng kiểm tra
 
-Mọi tệp của bản 0.9.2 đều có trên [trang phát hành](https://github.com/liteminergpu/liteminer/releases/latest). Để đối chiếu tệp tải về với `SHA256SUMS.txt`, chạy `certutil -hashfile TỆP SHA256` trên Windows hoặc `sha256sum -c --ignore-missing SHA256SUMS.txt` trên Linux.
+Mọi tệp của bản 1.0.0 đều có trên [trang phát hành](https://github.com/liteminergpu/liteminer/releases/latest). Để đối chiếu tệp tải về với `SHA256SUMS.txt`, chạy `certutil -hashfile TỆP SHA256` trên Windows hoặc `sha256sum -c --ignore-missing SHA256SUMS.txt` trên Linux.
 
 | Nền tảng | Tệp | Dung lượng | SHA-256 | Quét |
 |---|---|---:|---|---|
-| Windows x64 (bản di động) | [`LiteMiner-0.9.2-windows-x64-portable.zip`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/LiteMiner-0.9.2-windows-x64-portable.zip) | 120.2 MB | <sub>`bf030ef0766274f5fda61d354c392d3655ed438e714aa87b329009c9cde419ee`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/bf030ef0766274f5fda61d354c392d3655ed438e714aa87b329009c9cde419ee) |
-| Windows x64 (chỉ ứng dụng máy tính) | [`LiteMiner-GUI.exe`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/LiteMiner-GUI.exe) | 134.3 MB | <sub>`a8cd9413173616acf4975d381a2ce0ee0a7187095556c3325aaa73c20eac0655`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/a8cd9413173616acf4975d381a2ce0ee0a7187095556c3325aaa73c20eac0655) |
-| Linux x64 | [`LiteMiner-0.9.2-linux-x64-portable.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/LiteMiner-0.9.2-linux-x64-portable.tar.gz) | 116.3 MB | <sub>`28833647370a335009dff530559c47590442ed747511aa338b1ea1733a7f7961`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/28833647370a335009dff530559c47590442ed747511aa338b1ea1733a7f7961) |
-| HiveOS | [`liteminer-0.9.2.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/liteminer-0.9.2.tar.gz) | 34.2 MB | <sub>`8ee6f00ba5630155ae2e7dd07ded976046618844f5ef255d616b94294a9318ff`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/8ee6f00ba5630155ae2e7dd07ded976046618844f5ef255d616b94294a9318ff) |
-| Docker (build context) | [`LiteMiner-0.9.2-docker.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/LiteMiner-0.9.2-docker.tar.gz) | 34.2 MB | <sub>`614eda583453f8a0fa37cd2f050180d38c9e114ff639f4e707f29d0bae7d082f`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/614eda583453f8a0fa37cd2f050180d38c9e114ff639f4e707f29d0bae7d082f) |
-| Debian / Ubuntu | [`liteminer_0.9.2_amd64.deb`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/liteminer_0.9.2_amd64.deb) | 34.3 MB | <sub>`47eb799669477996d554de918ab689addea7a89c4f9c50c08187ce57e600049a`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/47eb799669477996d554de918ab689addea7a89c4f9c50c08187ce57e600049a) |
-| Debian / Ubuntu | [`liteminer-gui_0.9.2_amd64.deb`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/liteminer-gui_0.9.2_amd64.deb) | 47.9 MB | <sub>`52bff966fd2ee7db93a1c87837f296ab47b31b51f93a300659a4028433cbdf63`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/52bff966fd2ee7db93a1c87837f296ab47b31b51f93a300659a4028433cbdf63) |
-| Fedora / RHEL / openSUSE | [`liteminer-0.9.2-1.x86_64.rpm`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/liteminer-0.9.2-1.x86_64.rpm) | 28.0 MB | <sub>`571ea09f754b8a969d2dbad2a3d0c21ee902a9b3715e4a96d7e1c4b7a88814a3`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/571ea09f754b8a969d2dbad2a3d0c21ee902a9b3715e4a96d7e1c4b7a88814a3) |
-| Fedora / RHEL / openSUSE | [`liteminer-gui-0.9.2-1.x86_64.rpm`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/liteminer-gui-0.9.2-1.x86_64.rpm) | 32.9 MB | <sub>`303953ada08c68f80828aaabc604171c8eeb84466072a5765d2a5980ac2536af`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/303953ada08c68f80828aaabc604171c8eeb84466072a5765d2a5980ac2536af) |
-| Flatpak (mọi bản phân phối) | [`LiteMiner-0.9.2.flatpak`](https://github.com/liteminergpu/liteminer/releases/download/v0.9.2/LiteMiner-0.9.2.flatpak) | 61.7 MB | <sub>`2d0b86490a12978840ebafcf6b8615c1e73e4f8af082349ffbcadbb029200385`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/2d0b86490a12978840ebafcf6b8615c1e73e4f8af082349ffbcadbb029200385) |
+| Windows x64 (bản di động) | [`LiteMiner-1.0.0-windows-x64-portable.zip`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/LiteMiner-1.0.0-windows-x64-portable.zip) | 137.4 MB | <sub>`ad3ca983d3d5ecca1f5dbb04d5418526006c58143113fff3db8adce4364b6ac3`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/ad3ca983d3d5ecca1f5dbb04d5418526006c58143113fff3db8adce4364b6ac3) |
+| Windows x64 (chỉ ứng dụng máy tính) | [`LiteMiner-GUI.exe`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/LiteMiner-GUI.exe) | 153.0 MB | <sub>`b2cc7498ffa8fcb04994646e7747d2319b0105b6ac9c1200732585e3f7f4cca0`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/b2cc7498ffa8fcb04994646e7747d2319b0105b6ac9c1200732585e3f7f4cca0) |
+| Linux x64 | [`LiteMiner-1.0.0-linux-x64-portable.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/LiteMiner-1.0.0-linux-x64-portable.tar.gz) | 133.1 MB | <sub>`7ea3b9ab30d4932f54b9382bcd72df2ede3054bedd3f406626000e58cc73eb5c`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/7ea3b9ab30d4932f54b9382bcd72df2ede3054bedd3f406626000e58cc73eb5c) |
+| HiveOS | [`liteminer-1.0.0.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/liteminer-1.0.0.tar.gz) | 41.3 MB | <sub>`d302482836a3f83adfb39e54c40a8ba8f30fd31951d69914043c8c4bdc52ad3c`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/d302482836a3f83adfb39e54c40a8ba8f30fd31951d69914043c8c4bdc52ad3c) |
+| Docker (build context) | [`LiteMiner-1.0.0-docker.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/LiteMiner-1.0.0-docker.tar.gz) | 41.3 MB | <sub>`b2f76d4f2d634a046578ea97f9dd0f1548b026f77f41029dfaafb1cc4500d918`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/b2f76d4f2d634a046578ea97f9dd0f1548b026f77f41029dfaafb1cc4500d918) |
+| Debian / Ubuntu (trình đào dòng lệnh) | [`liteminer_1.0.0_amd64.deb`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/liteminer_1.0.0_amd64.deb) | 41.5 MB | <sub>`fbc3fd3096cd48aa1831ef77203bed67662eeef28f92cdaba91b570921cb674a`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/fbc3fd3096cd48aa1831ef77203bed67662eeef28f92cdaba91b570921cb674a) |
+| Debian / Ubuntu (ứng dụng giao diện) | [`liteminer-gui_1.0.0_amd64.deb`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/liteminer-gui_1.0.0_amd64.deb) | 50.5 MB | <sub>`4177a1e7eb3d6fd16d5fd8469bda0e62f3bcefe3e511c3a7439a075d873e40d3`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/4177a1e7eb3d6fd16d5fd8469bda0e62f3bcefe3e511c3a7439a075d873e40d3) |
+| Fedora / RHEL / openSUSE (trình đào dòng lệnh) | [`liteminer-1.0.0-1.x86_64.rpm`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/liteminer-1.0.0-1.x86_64.rpm) | 34.7 MB | <sub>`ff45602bde357c2f6fd6f7201fd383759fcbbf764e74621f28f306302f129c29`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/ff45602bde357c2f6fd6f7201fd383759fcbbf764e74621f28f306302f129c29) |
+| Fedora / RHEL / openSUSE (ứng dụng giao diện) | [`liteminer-gui-1.0.0-1.x86_64.rpm`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/liteminer-gui-1.0.0-1.x86_64.rpm) | 34.6 MB | <sub>`2c2892b004d336809787d29b32185ef3e3a985c2d7bf54435832a44d0ea52c1f`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/2c2892b004d336809787d29b32185ef3e3a985c2d7bf54435832a44d0ea52c1f) |
+| Flatpak (mọi bản phân phối) | [`LiteMiner-1.0.0.flatpak`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/LiteMiner-1.0.0.flatpak) | 69.2 MB | <sub>`a4218a0fdda53ca3f3d719d523ffcfd6519cbe1f2fc1a708b6e9203113175c41`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/a4218a0fdda53ca3f3d719d523ffcfd6519cbe1f2fc1a708b6e9203113175c41) |
 
 > [!IMPORTANT]
 > Phần mềm diệt virus đánh dấu gần như mọi trình đào là "chương trình có thể không mong muốn" hoặc "trình đào coin". Đây là một loại phần mềm, không phải một mối đe dọa cụ thể, vì vậy các báo cáo VirusTotal được dẫn công khai ở trên. Chỉ tải LiteMiner từ trang này và đối chiếu tổng kiểm tra. Nếu Windows Defender xóa tệp, hãy thêm thư mục LiteMiner vào danh sách loại trừ của nó. Smart App Control của Windows 11, nếu đang bật, sẽ chặn các chương trình không có chữ ký của nhà phát hành, kể cả LiteMiner, và không có nút "Vẫn chạy"; khi đó LiteMiner chỉ chạy được khi tắt tính năng này (Bảo mật Windows → Kiểm soát ứng dụng và trình duyệt).
@@ -203,8 +210,27 @@ Mọi tệp của bản 0.9.2 đều có trên [trang phát hành](https://githu
 
 | Coin | Thuật toán | NVIDIA (CUDA) | AMD / Intel (OpenCL) | Devfee |
 |---|---|---|---|---:|
-| [Pearl (PRL)](https://pool.kryptex.com/prl) | Pearl (int8 MatMul PoW), `-a pearl` | Pascal (GTX 10) trở lên | có (chưa đo) | 2% |
+| [Pearl (PRL)](https://pool.kryptex.com/prl) | Pearl (MatMul PoW: int8, FP8), `-a pearl` | Pascal (GTX 10) trở lên<br><sub>PRL sau hard fork: TITAN V, RTX 20 trở lên</sub> | có | 2% |
 | [Quantus (QTC)](https://pool.kryptex.com/qtc) | QPoW (Poseidon2), `-a quantus` | Maxwell (GTX 900) trở lên | có | 2% |
+| [z0 (Z0)](https://miners.science/coin/z0) | QPoW (Poseidon2), `-a z0` | Maxwell (GTX 900) trở lên | có | 2%&nbsp;(QTC) |
+| [Qubitcoin (qhash)](https://qtc.luckypool.io/) | qhash (SHA-256 + circuit), `-a qubitcoin` | Maxwell (GTX 900) trở lên | có | 2% |
+| [Parano1d (NOID)](https://noid.luckypool.io/) | Poseidon2b, `-a parano1d` | Ampere (RTX 30) trở lên, driver 610+ | không | 2% |
+| [Tenrai (TRAI)](https://trai.suprnova.cc/) | TenQ, `-a tenrai` | Maxwell (GTX 900) trở lên | có | 2% |
+
+**Trên bộ xử lý**, song song với card đồ họa hoặc riêng lẻ: một công tắc trong ứng dụng giao diện ở Cài đặt, Đào. Trong terminal, `--cpu` cùng `--cpu-coin` thêm bộ xử lý vào coin của card đồ họa, còn `-a` với tên trong bảng thì chỉ đào trên bộ xử lý.
+
+| Coin | Trong terminal | Pool tích hợp sẵn | Devfee |
+|---|---|---|---:|
+| Monero (XMR) | `monero` | Kryptex: `stratum+ssl://xmr.kryptex.network:8029` <sub>TLS</sub><br>HeroMiners: `stratum+ssl://de.monero.herominers.com:1111` <sub>TLS</sub> | 2%&nbsp;(XMR) |
+| QRL | `qrl` | HeroMiners: `stratum+ssl://de.qrl.herominers.com:1166` <sub>TLS</sub> | 2%&nbsp;(XMR) |
+| Tari (XTM) | `tari-rx` | Kryptex: `stratum+ssl://xtm-rx.kryptex.network:8038` <sub>TLS</sub><br>LuckyPool: `stratum+ssl://eu.lproute.com:9118` <sub>TLS, chứng chỉ cố định</sub> | 2%&nbsp;(XTM) |
+| Epic Cash (EPIC) | `epic` | EpicPool: `stratum+ssl://eu1.epicpool.io:3334` <sub>TLS</sub><br>IniAku: `stratum+ssl://eu.epic.iniaku.my.id:3334` <sub>TLS</sub> | 2%&nbsp;(XMR) |
+| Zephyr (ZEPH) | `zephyr` | HeroMiners: `stratum+ssl://de.zephyr.herominers.com:1123` <sub>TLS</sub><br>2Miners: `stratum+ssl://zeph.2miners.com:12222` <sub>TLS</sub><br>MiningOcean: `stratum+ssl://de-zephyr.miningocean.org:5442` <sub>TLS</sub> | 2%&nbsp;(XMR) |
+| Salvium (SAL) | `salvium` | MiningOcean: `stratum+ssl://de-salvium.miningocean.org:8442` <sub>TLS</sub> | 2%&nbsp;(XMR) |
+| XDAG | `xdag` | XDAG Miner: `stratum+ssl://equal.xdagminer.com:13003` <sub>TLS, chứng chỉ cố định</sub> | 2%&nbsp;(XMR) |
+| Etica (ETI) | `etica` | XdagReef: `stratum+tcp://mine.xdagreef.org:3101` <sub>chỉ TCP</sub> | 2%&nbsp;(XMR) |
+
+Ứng dụng giao diện có thể tự chọn coin có lợi nhất trong số này; nó không bao giờ chọn XDAG và Etica vì hai coin này gần như không được giao dịch. Trong ngoặc là coin dùng để đào phần phí. Thư viện cho bộ xử lý là RandomX (BSD-3-Clause, © tevador, The Monero Project); nó nằm sẵn trong chương trình và chỉ được ghi ra đĩa khi bạn bật đào trên bộ xử lý. Nếu phần mềm diệt virus xóa tệp đó, chỉ bộ xử lý dừng lại; card đồ họa vẫn tiếp tục đào.
 
 Chúng tôi thêm coin khi bạn yêu cầu hoặc khi coin đó trở nên đáng đào. Khi không có gì mới đáng thêm, chúng tôi không thêm cho dài danh sách mà làm các thuật toán hiện có chạy nhanh hơn trên GPU của bạn.
 
@@ -212,14 +238,17 @@ Chúng tôi thêm coin khi bạn yêu cầu hoặc khi coin đó trở nên đá
 
 LiteMiner làm việc với mọi pool hỗ trợ giao thức Stratum của coin, qua TLS (`stratum+ssl://`, có xác minh chứng chỉ) hoặc TCP thường (`stratum+tcp://`). Các pool dưới đây được tích hợp sẵn trong ứng dụng: ứng dụng chọn máy chủ có độ trễ thấp nhất, giữ một khu vực khác làm dự phòng tự động và kiểm tra tên đăng nhập của bạn có đúng định dạng cho pool đó hay không.
 
-| Pool | PRL | QTC | Đăng nhập | Máy chủ |
-|---|---|---|---|---:|
-| **[Kryptex](https://pool.kryptex.com/prl)**<br><sub>[đăng ký](https://www.kryptex.com/register?ref=b629c482)</sub> | `stratum+ssl://prl.kryptex.network:8048`<br><sub>TLS, TCP 7048</sub> | `stratum+ssl://qtc.kryptex.network:8049`<br><sub>TLS, TCP 7049</sub> | tài khoản Kryptex hoặc ví | 8 |
-| **[PearlFortune](https://pearlfortune.org/)** | `stratum+ssl://global.pearlfortune.org:443`<br><sub>TLS, chứng chỉ cố định</sub> | - | địa chỉ ví | 1 |
-| **[LuckyPool](https://pearl.luckypool.io/)** | `stratum+ssl://pearl-eu1.luckypool.io:3360`<br><sub>TLS, chứng chỉ cố định</sub> | `stratum+ssl://eu.lproute.com:5660`<br><sub>TLS, chứng chỉ cố định</sub> | địa chỉ ví | 19 |
-| **[F2Pool](https://www.f2pool.com/coin/pearl)**<br><sub>[đăng ký](https://www.f2pool.com/user/signup)</sub> | `stratum+tcp://pearl.f2pool.com:5500`<br><sub>chỉ TCP</sub> | `stratum+tcp://qtc.f2pool.com:4500`<br><sub>chỉ TCP</sub> | tên tài khoản pool | 1 |
-| **[HeroMiners](https://pearl.herominers.com/)** | `stratum+ssl://de.pearl.herominers.com:1200`<br><sub>TLS</sub> | `stratum+ssl://de.quantus.herominers.com:1155`<br><sub>TLS</sub> | địa chỉ ví | 15 |
-| **[2Miners](https://2miners.com/prl-mining-pool)** | `stratum+ssl://prl.2miners.com:11818`<br><sub>TLS, TCP 1818</sub> | `stratum+ssl://qtc.2miners.com:13636`<br><sub>TLS, TCP 3636</sub> | địa chỉ ví | 3 |
+| Pool | PRL | QTC | Z0 | qhash | NOID | TRAI | Đăng nhập | Máy chủ |
+|---|---|---|---|---|---|---|---|---:|
+| **[Kryptex](https://pool.kryptex.com/prl)**<br><sub>[đăng ký](https://www.kryptex.com/register?ref=b629c482)</sub> | `stratum+ssl://prl.kryptex.network:8048`<br><sub>TLS, TCP 7048</sub> | `stratum+ssl://qtc.kryptex.network:8049`<br><sub>TLS, TCP 7049</sub> | - | - | - | - | tài khoản Kryptex hoặc ví | 8 |
+| **[PearlFortune](https://pearlfortune.org/)** | `stratum+ssl://global.pearlfortune.org:443`<br><sub>TLS, chứng chỉ cố định</sub> | - | - | - | - | - | địa chỉ ví | 1 |
+| **[LuckyPool](https://pearl.luckypool.io/)** | `stratum+ssl://pearl-eu1.luckypool.io:3360`<br><sub>TLS, chứng chỉ cố định</sub> | `stratum+ssl://eu.lproute.com:5660`<br><sub>TLS, chứng chỉ cố định</sub> | - | `stratum+ssl://qtc-eu.lproute.com:8610`<br><sub>TLS, chứng chỉ cố định</sub> | `stratum+ssl://eu.lproute.com:3338`<br><sub>TLS, chứng chỉ cố định</sub> | - | địa chỉ ví | 19 |
+| **[F2Pool](https://www.f2pool.com/coin/pearl)**<br><sub>[đăng ký](https://www.f2pool.com/user/signup)</sub> | `stratum+tcp://pearl.f2pool.com:5500`<br><sub>chỉ TCP</sub> | `stratum+tcp://qtc.f2pool.com:4500`<br><sub>chỉ TCP</sub> | - | - | - | - | tên tài khoản pool | 1 |
+| **[HeroMiners](https://pearl.herominers.com/)** | `stratum+ssl://de.pearl.herominers.com:1200`<br><sub>TLS</sub> | `stratum+ssl://de.quantus.herominers.com:1155`<br><sub>TLS</sub> | - | `stratum+ssl://de.qubitcoin.herominers.com:1195`<br><sub>TLS</sub> | `stratum+ssl://de.parano1d.herominers.com:1115`<br><sub>TLS</sub> | - | địa chỉ ví | 15 |
+| **[2Miners](https://2miners.com/prl-mining-pool)** | `stratum+ssl://prl.2miners.com:11818`<br><sub>TLS, TCP 1818</sub> | `stratum+ssl://qtc.2miners.com:13636`<br><sub>TLS, TCP 3636</sub> | - | - | - | - | địa chỉ ví | 3 |
+| **[miners.science](https://miners.science/coin/z0)** | - | - | `stratum+ssl://stratum.miners.science:8845`<br><sub>TLS</sub> | - | - | - | địa chỉ ví | 5 |
+| **[InnovPool](https://z0.innovpool.com/)**<br><sub>[đăng ký](https://z0.innovpool.com/)</sub> | - | - | `stratum+ssl://global.innovpool.com:24143`<br><sub>TLS, TCP 24133</sub> | - | - | `stratum+tcp://global.innovpool.com:24233`<br><sub>chỉ TCP</sub> | địa chỉ ví | 12 |
+| **[Suprnova](https://noid.suprnova.cc/)** | - | - | - | - | `stratum+ssl://noid.suprnova.cc:3341`<br><sub>TLS, TCP 3337</sub> | `stratum+ssl://trai.suprnova.cc:8686`<br><sub>TLS, TCP 8684</sub> | địa chỉ ví | 1 |
 
 Trình đào dòng lệnh làm được điều tương tự qua tệp cấu hình (`LiteMiner --init` tạo tệp mẫu):
 
@@ -244,8 +273,8 @@ Trình đào dòng lệnh làm được điều tương tự qua tệp cấu hì
 | Tùy chọn | Mô tả |
 |---|---|
 | `-V`, `--version` | hiển thị phiên bản và bản dựng rồi thoát |
-| `-a`, `--algorithm` `ALGORITHM` | `pearl` (mặc định), `quantus` / `qpow` / `qtc` |
-| `--config` `CONFIG` | tệp cấu hình JSON (mặc định: `miner.json` cho Pearl, `quantus.json` cho Quantus) |
+| `-a`, `--algorithm` `ALGORITHM` | `pearl` (mặc định), `quantus` / `qpow` / `qtc`, `z0`, `qubitcoin`, `parano1d`, `tenrai`; trên bộ xử lý: `randomx` (Monero), `qrl`, `tari-rx`, `epic`, `zephyr`, `salvium`, `xdag`, `etica` |
+| `--config` `CONFIG` | tệp cấu hình JSON (mặc định: `miner.json` cho Pearl, `quantus.json` cho Quantus, các coin khác theo tên coin, ví dụ `z0.json` hoặc `monero.json`) |
 | `-o`, `--pool` `POOL` | địa chỉ pool kèm cổng: `stratum+ssl://host:port` hoặc `stratum+tcp://host:port` |
 | `-u`, `--wallet` `WALLET` | địa chỉ ví hoặc tài khoản pool |
 | `-w`, `--worker` `WORKER` | tên worker (mặc định: `rig1`) |
@@ -260,8 +289,14 @@ Trình đào dòng lệnh làm được điều tương tự qua tệp cấu hì
 | `--autotune` | Pearl tốc độ tối đa: khi khởi động, đo và chọn thiết lập tính toán (tối đa 4 phút, không đào trong lúc đó) thay cho thiết lập dựng sẵn của kiến trúc; kết quả được lưu cho các lần sau |
 | `--background` | chế độ tự động: tốc độ tối đa khi GPU rảnh; nhường cho game và các chương trình GPU khác, tạm dừng khi chúng cần toàn bộ card |
 | `--idle-only` | chỉ chạy tốc độ tối đa khi không ai dùng máy tính (không có thao tác bàn phím, chuột trong `--idle-seconds`); thời gian còn lại tạm dừng nhưng vẫn giữ kết nối pool; trên Windows cũng nhường cho các chương trình GPU khác như chế độ tự động |
-| `--idle-seconds` `IDLE_SECONDS` | số giây không có thao tác bàn phím, chuột trước khi bắt đầu đào (10..86400, mặc định 120); bật `--idle-only` |
+| `--idle-seconds` `IDLE_SECONDS` | số giây không có thao tác bàn phím, chuột trước khi bắt đầu đào (10..86400, mặc định 120); bật `--idle-only`, trừ khi dùng cùng `--cpu-mode idle` |
 | `--no-load-pause` | không tạm dừng khi chương trình khác dùng GPU nhiều mà tiếp tục đào ở mức thấp nhất; bật `--background` nếu không có `--idle-only` |
+| `--cpu` | đào thêm Monero hoặc coin khác trên bộ xử lý, song song với card đồ họa, bằng pool và ví riêng (`--cpu-pool`, `--cpu-wallet`); để chỉ đào trên bộ xử lý, dùng `--algorithm randomx` |
+| `--cpu-coin` `COIN` | coin cho `--cpu`: `monero` (mặc định), `qrl`, `tari-rx`, `epic`, `zephyr`, `salvium`, `xdag`, `etica` |
+| `--cpu-pool` `POOL` | pool của coin đó cho `--cpu` (`stratum+ssl://host:port`) |
+| `--cpu-wallet` `WALLET` | địa chỉ của coin đó hoặc tài khoản pool cho `--cpu` |
+| `--cpu-mode` `{auto,full,idle}` | `auto` (mặc định): ít luồng hơn khi bạn dùng máy hoặc chương trình khác cần bộ xử lý, ít nhất khi có game toàn màn hình; `full`: luôn dùng mọi luồng; `idle`: chỉ khi không ai dùng máy |
+| `--cpu-threads` `N` | số luồng đào tối đa trên bộ xử lý (mặc định: theo bộ nhớ đệm, đo một lần) |
 | `--mine-on-battery` | vẫn đào khi máy chạy bằng pin (mặc định tạm dừng đến khi cắm điện lại: chạy pin thì hashrate thường thấp hơn nhiều) |
 | `--allow-sleep` | cho phép máy tính ngủ theo bộ hẹn giờ khi đang đào (mặc định máy không ngủ khi GPU đang đào; màn hình vẫn có thể tắt) |
 | `--oc` `{off,eco,profit,boost}` | xung nhịp và giới hạn công suất GPU: off (mặc định) không thay đổi; eco tìm hashrate trên mỗi watt tốt nhất (giảm điện áp nhân, giới hạn công suất và các xung nhịp đồng coin không cần); profit đo các cài đặt từ xung nhịp làm việc trở xuống và chạy cài đặt kiếm nhiều nhất sau khi trừ tiền điện (--power-price; kiểm tra mỗi 6 giờ theo giá của 6 giờ gần nhất, chỉ đổi khi hơn 3%; tạm dừng khi mọi cài đặt đều lỗ); boost tìm hashrate cao nhất (tăng xung nhịp nhân khi còn có lợi và kết quả vẫn đúng). Giới hạn công suất và điện áp không bao giờ vượt giá trị xuất xưởng. Hiện chỉ hỗ trợ NVIDIA; cần quyền quản trị (Windows hỏi một lần mỗi phiên) hoặc root. Cài đặt gốc được khôi phục khi tạm dừng, giảm tốc và thoát |
@@ -290,8 +325,9 @@ Trình đào dòng lệnh làm được điều tương tự qua tệp cấu hì
 | `--no-log-file` | không ghi tệp nhật ký |
 | `--log-format` `{text,json}` | đầu ra console: `text` (mặc định) hoặc mỗi dòng một bản ghi JSON (cho script) |
 | `--no-update-check` | không kiểm tra phiên bản mới (mặc định cứ 3-4 giờ đọc trang phát hành công khai một lần; chỉ gửi tên và phiên bản chương trình) |
+| `--no-anonymous-telemetry` | không gửi dữ liệu sử dụng ẩn danh (mặc định khoảng mỗi ngày một lần: hashrate, kiểu card đồ họa, xung nhịp, công suất, nhiệt độ và mã lỗi kèm một ID ngẫu nhiên; không bao giờ gửi ví, pool, tên worker hay tên máy tính) |
 | `--gui` | mở ứng dụng giao diện (trên Windows cũng có thể dùng `LiteMiner-GUI.exe`) |
-| `--init` | tạo các cấu hình mẫu `miner.example.json` và `quantus.example.json` trong thư mục hiện tại |
+| `--init` | tạo cấu hình mẫu của mọi coin (`miner.example.json`, `quantus.example.json` và các tệp khác) trong thư mục hiện tại |
 | `--runtime-info` | hiển thị thư mục chứa các tệp đã giải nén của chương trình |
 | `--verify-package` | kiểm tra mọi tệp của chương trình theo tổng kiểm tra tích hợp |
 
@@ -299,11 +335,18 @@ Ví dụ thường dùng:
 
 ```bash
 LiteMiner --list-devices                                # LiteMiner thấy những GPU nào và mỗi GPU đào được coin nào
-LiteMiner -a quantus ... --devices 0,2                  # chỉ đào trên GPU 0 và 2 (mỗi GPU một worker)
+LiteMiner -a quantus ... --devices 0,2                  # chỉ đào trên GPU 0 và 2
 LiteMiner -a pearl ... --background                     # chế độ tự động: nhường cho game và các chương trình GPU khác
 LiteMiner -a pearl ... --idle-only --idle-seconds 300   # chỉ đào sau 5 phút không dùng bàn phím và chuột
 LiteMiner -a quantus ... --thermal-gpu gpu1=78:86:72    # giới hạn nhiệt độ riêng cho một card
 LiteMiner -B -a pearl --benchmark-seconds 300           # benchmark 5 phút, không cần ví
+LiteMiner -a pearl ... --oc eco                         # hashrate trên mỗi watt cao nhất; cần quyền quản trị viên
+
+# đào Monero trên bộ xử lý song song với GPU
+LiteMiner -a pearl ... --cpu --cpu-coin monero --cpu-pool stratum+ssl://xmr.kryptex.network:8029 --cpu-wallet YOUR_XMR_WALLET
+
+# chỉ đào Monero trên bộ xử lý
+LiteMiner -a monero -o stratum+ssl://xmr.kryptex.network:8029 -u YOUR_XMR_WALLET -w rig1
 ```
 
 ## Thống kê và nhật ký
@@ -314,8 +357,6 @@ LiteMiner -B -a pearl --benchmark-seconds 300           # benchmark 5 phút, kh�
 Khi chạy song song trong cùng thư mục, mỗi bản chạy dùng một tệp nhật ký mặc định riêng (`liteminer.log`, `liteminer-2.log`, v.v.).
 
 **API cục bộ.** Một API JSON nhỏ, chỉ đọc, tại `127.0.0.1:4280`. Ứng dụng giao diện dùng API này, và script cũng như bảng điều khiển của bạn cũng dùng được:
-
-Nếu cổng mặc định của CLI đang được dùng, chương trình chọn một cổng trống và ghi URL thực tế vào nhật ký. Dùng `--api-port` để cố định cổng.
 
 | Endpoint | Trả về |
 |---|---|
@@ -329,74 +370,78 @@ curl -s http://127.0.0.1:4280/api/v1/summary
 ```
 
 ```json
-{"api_version":1,"product":"LiteMiner","version":"0.9.2","algorithm":"quantus","uptime_seconds":180.4,
+{"api_version":1,"product":"LiteMiner","version":"1.0.0","algorithm":"quantus","uptime_seconds":180.4,
  "health":"ok","devices":1,"device_states":{"mining":1},"rate":518.6,"unit":"MH/s","rate_window_seconds":60,
  "shares":{"accepted":2,"rejected":0,"submitted":2,"lost_unacknowledged":0,"discarded_stale":0,"verification_rejected":0,"pending":0},
  "max_temperature_c":64,"power_w":196.0,"pools":["qtc.kryptex.network:8049"]}
 ```
 
+Nếu cổng mặc định của CLI đang được dùng, chương trình chọn một cổng trống và ghi URL thực tế vào nhật ký. Dùng `--api-port` để cố định cổng.
+
 API chỉ lắng nghe trên giao diện loopback (`--api-bind` nhận `127.0.0.1`, `::1` hoặc `localhost`), kiểm tra header `Host` để chặn DNS rebinding và không bao giờ trả về ví, mật khẩu hay bất kỳ giá trị cấu hình nào. **API cố ý không có endpoint điều khiển:** không gì trên mạng có thể dừng, cấu hình lại hay chuyển hướng trình đào của bạn. Để dừng trình đào từ script, dùng `--stop-file ĐƯỜNG_DẪN` (ngay khi tệp xuất hiện, mỗi GPU hoàn tất phần việc hiện tại rồi trình đào thoát) hoặc gửi Ctrl+C / SIGINT.
 
 **HiveOS** nhận hashrate của từng GPU (khớp theo bus PCI) qua thống kê chuẩn dành cho trình đào tùy chỉnh; nhiệt độ và quạt do Hive tự đọc.
 
+**Dữ liệu ẩn danh.** Khoảng mỗi ngày một lần, và sau khi driver gặp lỗi hoặc khi `--oc` đã tìm được thiết lập, LiteMiner gửi một báo cáo nhỏ (tối đa 32 KB): kiểu card đồ họa, hashrate, xung nhịp, công suất, nhiệt độ, phiên bản driver và hệ thống, kiểu bộ xử lý (khi nó đào), máy tính có được dùng qua Remote Desktop hay chạy bằng pin không, mã lỗi và một ID ngẫu nhiên thay đổi sau mỗi 30 ngày. Báo cáo không bao giờ chứa ví, pool, tên worker hay tên máy tính, đường dẫn tệp hoặc số sê-ri. Máy chủ không lưu địa chỉ IP: nó chỉ đếm số yêu cầu bằng một mã băm bị xóa khi hết tháng. Báo cáo gần nhất nằm trong `anonymous-telemetry-last.json` (`%LOCALAPPDATA%\LiteMiner`, Linux: `~/.cache/LiteMiner`) để bạn có thể đọc. Để tắt, dùng `--no-anonymous-telemetry` hoặc tùy chọn trong ứng dụng ở Cài đặt, Nâng cao. Nếu pool dùng proxy hoặc DoH thì không có gì được gửi.
+
 ## GPU và hashrate
 
-Kết quả thật của LiteMiner 0.9.2 và các bản dựng gần đây trên 70 mẫu GPU. Dấu `?` nghĩa là chúng tôi chưa đo tổ hợp đó, không phải là nó không chạy được.
+Kết quả thật của LiteMiner 1.0.0 và các bản dựng gần đây trên 70 mẫu GPU. Dấu `?` nghĩa là chúng tôi chưa đo tổ hợp đó, không phải là nó không chạy được.
 
 #### GeForce và TITAN
 
-| GPU | PRL, TH/s | QTC, MH/s | Lần thử gần nhất |
-|---|---:|---:|---|
-| RTX 5090 | 407.7 | 1620.6 | 2026-11 |
-| RTX 5090 Laptop | 156.3 | 545.1 | 2026-11 |
-| RTX 5080 | 260.8 | 1044.7 | 2026-11 |
-| RTX 5070 | 150.3 | 636.6 | 2026-11 |
-| RTX 5070 Ti | 223.7 | 893.7 | 2026-11 |
-| RTX 5060 | 91.2 | 374.1 | 2026-11 |
-| RTX 5060 Ti | 109.4 | 448.3 | 2026-11 |
-| RTX 4090 | 363.7 | 1476.4 | 2026-12 |
-| RTX 4080 | 229.8 | 904.9 | 2026-11 |
-| RTX 4080 SUPER | 235.4 | 930.8 | 2026-11 |
-| RTX 4070 | 139.8 | 551.3 | 2026-11 |
-| RTX 4070 SUPER | 139.1 | 485.6 | 2026-11 |
-| RTX 4070 Ti SUPER | 186.2 | 730.0 | 2026-11 |
-| RTX 4060 | 70.3 | 283.6 | 2026-11 |
-| RTX 4060 Laptop | 55.5 | 154.7 | 2026-11 |
-| RTX 4060 Ti | 104.1 | 403.2 | 2026-11 |
-| RTX 3090 | 164.2 | 687.5 | 2026-12 |
-| RTX 3090 Ti | 163.8 | 660.5 | 2026-11 |
-| RTX 3080 | 131.3 | 538.6 | 2026-11 |
-| RTX 3080 Ti | 153.6 | 628.0 | 2026-11 |
-| RTX 3070 | 88.2 | 353.6 | 2026-11 |
-| RTX 3070 Ti | 103.9 | 415.1 | 2026-11 |
-| RTX 3060 | 58.3 | 242.9 | 2026-12 |
-| RTX 3060 Laptop | 57.8 | 206.4 | 2026-11 |
-| RTX 3060 Ti | 77.3 | 315.5 | 2026-11 |
-| RTX 3050 | 39.8 | 164.8 | 2026-11 |
-| RTX 3050 Laptop | 32.3 | 100.2 | 2026-11 |
-| RTX 2080 | 90.0 | 394.1 | 2026-11 |
-| RTX 2080 Ti | 103.8 | 443.1 | 2026-11 |
-| RTX 2070 | 63.8 | 272.5 | 2026-11 |
-| RTX 2070 SUPER | 62.8 | 289.9 | 2026-11 |
-| RTX 2060 | 52.0 | 240.7 | 2026-11 |
-| RTX 2060 SUPER | 58.0 | 248.1 | 2026-11 |
-| GTX 1660 | 2.75 | 50.3 | 2026-11 |
-| GTX 1660 SUPER | 9.37 | 172.2 | 2026-11 |
-| GTX 1660 Ti | 9.41 | 188.7 | 2026-11 |
-| GTX 1650 | 3.83 | 81.1 | 2026-11 |
-| GTX 1080 | 8.70 | 90.5 | 2026-11 |
-| GTX 1080 Ti | 14.3 | 127.3 | 2026-11 |
-| GTX 1070 | 7.83 | 67.8 | 2026-11 |
-| GTX 1070 Ti | 10.1 | 86.1 | 2026-11 |
-| GTX 1060 | 5.59 | 48.9 | 2026-11 |
-| GTX TITAN X | ? | 36.0 | 2026-10 |
-| TITAN RTX | 101.6 | 464.8 | 2026-11 |
-| TITAN V | 37.3 | 423.1 | 2026-11 |
-| TITAN Xp | 8.30 | 67.1 | 2026-10 |
+| GPU | PRL hiện tại, TH/s | PRL sau hard fork, TH/s | QTC / z0, MH/s | Qubitcoin, GH/s | Parano1d, MH/s | Tenrai, MH/s | Lần thử gần nhất |
+|---|---:|---:|---:|---:|---:|---:|---|
+| RTX 5090 | 407.7 | 395.0 | 1620.6 | ? | ? | ? | 2026-12 |
+| RTX 5090 Laptop | 156.3 | ? | 545.1 | ? | ? | ? | 2026-11 |
+| RTX 5080 | 260.8 | ? | 1044.7 | ? | ? | ? | 2026-11 |
+| RTX 5070 | 150.3 | ? | 636.6 | ? | ? | ? | 2026-11 |
+| RTX 5070 Ti | 223.7 | ? | 893.7 | ? | ? | ? | 2026-11 |
+| RTX 5060 | 91.2 | ? | 374.1 | ? | ? | ? | 2026-11 |
+| RTX 5060 Ti | 109.4 | 106.7 | 448.3 | ? | ? | ? | 2026-12 |
+| RTX 4090 | 363.7 | ? | 1476.4 | ? | ? | ? | 2026-12 |
+| RTX 4080 | 229.8 | ? | 904.9 | ? | ? | ? | 2026-11 |
+| RTX 4080 SUPER | 235.4 | ? | 930.8 | ? | ? | ? | 2026-11 |
+| RTX 4070 | 139.8 | ? | 551.3 | ? | ? | ? | 2026-11 |
+| RTX 4070 SUPER | 139.1 | ? | 485.6 | ? | ? | ? | 2026-11 |
+| RTX 4070 Ti SUPER | 186.2 | ? | 730.0 | ? | ? | ? | 2026-11 |
+| RTX 4060 | 70.3 | 11.4 | 283.6 | ? | ? | ? | 2026-12 |
+| RTX 4060 Laptop | 55.5 | ? | 154.7 | ? | ? | ? | 2026-11 |
+| RTX 4060 Ti | 104.1 | ? | 403.2 | ? | ? | ? | 2026-11 |
+| RTX 3090 | 164.2 | 34.6 | 687.5 | 3.00 | 61.2 | 5.33 | 2026-12 |
+| RTX 3090 Ti | 163.8 | ? | 660.5 | ? | ? | ? | 2026-11 |
+| RTX 3080 | 131.3 | ? | 538.6 | ? | ? | ? | 2026-11 |
+| RTX 3080 Ti | 153.6 | 19.4 | 628.0 | ? | ? | ? | 2026-12 |
+| RTX 3070 | 88.2 | ? | 353.6 | ? | ? | ? | 2026-11 |
+| RTX 3070 Ti | 103.9 | ? | 415.1 | ? | ? | ? | 2026-11 |
+| RTX 3060 | 58.3 | ? | 242.9 | ? | ? | ? | 2026-12 |
+| RTX 3060 Laptop | 57.8 | ? | 206.4 | ? | ? | ? | 2026-11 |
+| RTX 3060 Ti | 77.3 | ? | 315.5 | ? | ? | ? | 2026-11 |
+| RTX 3050 | 39.8 | ? | 164.8 | ? | ? | ? | 2026-11 |
+| RTX 3050 Laptop | 32.3 | ? | 100.2 | ? | ? | ? | 2026-11 |
+| RTX 2080 | 90.0 | ? | 394.1 | ? | ? | ? | 2026-11 |
+| RTX 2080 Ti | 103.8 | ? | 443.1 | ? | ? | ? | 2026-11 |
+| RTX 2070 | 63.8 | ? | 272.5 | ? | ? | ? | 2026-11 |
+| RTX 2070 SUPER | 62.8 | ? | 289.9 | ? | ? | ? | 2026-11 |
+| RTX 2060 | 52.0 | 11.6 | 240.7 | 1.24 | ? | 1.95 | 2026-12 |
+| RTX 2060 Laptop | 29.5 | ? | 152.3 | ? | ? | ? | 2026-11 |
+| RTX 2060 SUPER | 58.0 | ? | 248.1 | ? | ? | ? | 2026-11 |
+| GTX 1660 SUPER | 9.37 | ? | 172.2 | ? | ? | ? | 2026-11 |
+| GTX 1660 Ti | 9.41 | ? | 188.7 | ? | ? | ? | 2026-11 |
+| GTX 1650 | 3.83 | ? | 81.1 | ? | ? | ? | 2026-11 |
+| GTX 1080 | 8.70 | ? | 90.5 | ? | ? | ? | 2026-11 |
+| GTX 1080 Ti | 14.3 | ? | 127.3 | ? | ? | ? | 2026-11 |
+| GTX 1070 | 7.83 | ? | 67.8 | ? | ? | ? | 2026-11 |
+| GTX 1070 Ti | 10.1 | ? | 86.1 | ? | ? | ? | 2026-11 |
+| GTX 1060 | 5.59 | ? | 48.9 | ? | ? | ? | 2026-11 |
+| GTX TITAN X | ? | ? | 36.0 | ? | ? | ? | 2026-10 |
+| TITAN RTX | 101.6 | ? | 464.8 | ? | ? | ? | 2026-11 |
+| TITAN V | 37.3 | 17.9 | 423.1 | ? | ? | ? | 2026-12 |
+| TITAN Xp | 8.30 | ? | 67.1 | ? | ? | ? | 2026-10 |
 
 #### Card chuyên đào (CMP, P104)
 
-| GPU | PRL, TH/s | QTC, MH/s | Lần thử gần nhất |
+| GPU | PRL hiện tại, TH/s | QTC / z0, MH/s | Lần thử gần nhất |
 |---|---:|---:|---|
 | CMP 90HX | 65.4 | 345.5 | 2026-12 |
 | CMP 70HX | 55.2 | 211.8 | 2026-11 |
@@ -407,7 +452,7 @@ Kết quả thật của LiteMiner 0.9.2 và các bản dựng gần đây trên
 
 #### Máy trạm và trung tâm dữ liệu
 
-| GPU | PRL, TH/s | QTC, MH/s | Lần thử gần nhất |
+| GPU | PRL hiện tại, TH/s | QTC / z0, MH/s | Lần thử gần nhất |
 |---|---:|---:|---|
 | A10 | 92.8 | 396.6 | 2026-11 |
 | A100 PCIe | 194.7 | 404.8 | 2026-10 |
@@ -425,13 +470,13 @@ Kết quả thật của LiteMiner 0.9.2 và các bản dựng gần đây trên
 
 #### AMD Radeon
 
-| GPU | PRL, TH/s | QTC, MH/s | Lần thử gần nhất |
-|---|---:|---:|---|
-| RX 9070 XT | 137.7 | 293.2 | 2026-11 |
-| RX 9060 XT | 70.7 | 160.3 | 2026-11 |
-| RX 7900 XT | 48.0 | 334.3 | 2026-11 |
-| RX 7900 XTX | 59.6 | 396.4 | 2026-11 |
-| RX 7800 XT | 31.8 | 235.2 | 2026-11 |
+| GPU | PRL hiện tại, TH/s | PRL sau hard fork, TH/s | QTC / z0, MH/s | Qubitcoin, GH/s | Tenrai, MH/s | Lần thử gần nhất |
+|---|---:|---:|---:|---:|---:|---|
+| RX 9070 XT | 137.7 | 71.5 | 304.3 | 2.90 | 3.88 | 2026-12 |
+| RX 9060 XT | 70.7 | ? | 160.3 | ? | ? | 2026-11 |
+| RX 7900 XT | 48.0 | ? | 334.3 | ? | ? | 2026-11 |
+| RX 7900 XTX | 59.6 | 19.3 | 396.4 | 3.54 | 4.91 | 2026-12 |
+| RX 7800 XT | 31.8 | ? | 235.2 | ? | ? | 2026-11 |
 
 Card của bạn không có trong bảng, hoặc chậm hơn ở đây? Chạy `LiteMiner -B` (mặc định 15 phút) và gửi kết quả tới [lmsupp@proton.me](mailto:lmsupp@proton.me).
 
@@ -440,7 +485,7 @@ Card của bạn không có trong bảng, hoặc chậm hơn ở đây? Chạy `
 | Nội dung | Windows | Linux |
 |---|---|---|
 | Cài đặt của ứng dụng giao diện | `%LOCALAPPDATA%\LiteMiner\data` | `~/.local/share/liteminer` |
-| Cấu hình của trình đào dòng lệnh | `miner.json` và `quantus.json` trong thư mục hiện tại | tương tự; với các gói cài đặt là `~/.local/share/liteminer` |
+| Cấu hình của trình đào dòng lệnh | `miner.json`, `quantus.json` và `<coin>.json` trong thư mục hiện tại | tương tự; với các gói cài đặt là `~/.local/share/liteminer` |
 | Nhật ký | `%LOCALAPPDATA%\LiteMiner\runtime\logs\liteminer.log` | `~/.cache/LiteMiner/runtime/logs/liteminer.log` |
 
 Chương trình là bản di động: mỗi tệp EXE chứa mọi thứ cần thiết và tự kiểm tra tệp của mình mỗi lần khởi động. Phiên bản mới giải nén vào thư mục khác vẫn giữ cài đặt của bạn, còn các bản giải nén cũ được tự động xóa.
@@ -450,7 +495,7 @@ Chương trình là bản di động: mỗi tệp EXE chứa mọi thứ cần t
 <details>
 <summary><b>"No GPU found that LiteMiner can use" (không tìm thấy GPU dùng được)</b></summary>
 
-Cài driver mới nhất từ [NVIDIA](https://www.nvidia.com/Download/index.aspx) hoặc [AMD](https://www.amd.com/en/support). Với NVIDIA, Pearl cần Pascal (GTX 10) trở lên, Quantus cần Maxwell (GTX 900) trở lên. `LiteMiner --list-devices` cho biết trình đào thấy những GPU nào và mỗi GPU đào được coin nào.
+Cài driver mới nhất từ [NVIDIA](https://www.nvidia.com/Download/index.aspx) hoặc [AMD](https://www.amd.com/en/support). Với NVIDIA, Pearl cần Pascal (GTX 10) trở lên (sau hard fork: TITAN V, RTX 20 trở lên), Quantus cần Maxwell (GTX 900) trở lên. `LiteMiner --list-devices` cho biết trình đào thấy những GPU nào và mỗi GPU đào được coin nào.
 </details>
 
 <details>
@@ -460,9 +505,15 @@ Hầu hết phần mềm diệt virus đánh dấu trình đào theo loại, ch�
 </details>
 
 <details>
-<summary><b>"Another LiteMiner is already mining on this GPU" (mã thoát 8)</b></summary>
+<summary><b>"Already mining in another LiteMiner" (mã thoát 8)</b></summary>
 
 Mỗi lúc chỉ một bản LiteMiner được dùng một GPU. Đóng bản kia (hoặc ứng dụng giao diện, vốn chạy trình đào riêng), hoặc giao cho mỗi bản các GPU riêng bằng `--devices`.
+</details>
+
+<details>
+<summary><b>LiteMiner đang đào nhưng pool không hiển thị gì</b></summary>
+
+Pool hiển thị worker mới sau share được chấp nhận đầu tiên 15-20 phút, và một card chậm có thể không có share nào trong 30 phút hoặc lâu hơn. Hãy mở đúng trang của ví hoặc tài khoản mà bạn đã nhập. Một số pool chấp nhận mọi chuỗi làm tên đăng nhập, nên lỗi gõ sai ví không làm việc đào dừng lại; nếu địa chỉ không giống địa chỉ của coin này, nhật ký sẽ báo. Nếu hoàn toàn không kết nối được, hãy kiểm tra cổng: `stratum+ssl://` dành cho cổng mã hóa, `stratum+tcp://` cho cổng không mã hóa, còn nếu không ghi gì thì LiteMiner tự xác định.
 </details>
 
 <details>
@@ -474,13 +525,19 @@ Cài `ca-certificates`: LiteMiner xác minh chứng chỉ của pool bằng kho 
 <details>
 <summary><b>Không bắt đầu đào trên HiveOS</b></summary>
 
-Mở console bằng `miner` hoặc xem `/var/log/miner/custom/liteminer.log`; các tham số tạo từ Flight Sheet nằm trong `/hive/miners/custom/liteminer/liteminer.args`. Nguyên nhân thường gặp: Pool URL thuộc pool của coin khác (với pool đã biết, LiteMiner lấy coin từ địa chỉ); pool từ chối đăng nhập (kiểm tra ví hoặc tên đăng nhập `krx...`; đăng nhập bằng email cần `%WAL%/%WORKER_NAME%`); rig hết bộ nhớ (mỗi GPU cần khoảng 200 MB cho Pearl và 300 MB cho Quantus); bản cài hỏng sau lần tải thất bại (`/hive/miners/custom/custom-get <Installation URL> -f`); image HiveOS cũ (`hive-replace -s -y`). Pool hiển thị thống kê sau 15-20 phút kể từ khi bắt đầu; hashrate xuất hiện trước trên bảng điều khiển Hive và trong console `miner`. "Its mining kernel failed the startup check": hãy đặt lại hồ sơ ép xung (hồ sơ chỉnh cho thuật toán khác thường tính sai ở đây). Card chậm có thể mất 30 phút trở lên mới có một share (Pearl trên GTX 10 / P104-100): đừng đặt khởi động lại "không có share" của watchdog ngắn hơn mức đó. Card nóng sẽ chậm lại từ 85 C và tạm dừng ở 90 C, nên bảng điều khiển hiển thị thấp hơn hoặc 0: hãy để autofan của Hive làm mát card, hoặc thêm `--thermal off` vào Extra config nếu điều khiển quạt và nhiệt độ tới hạn của Hive đã bảo vệ rig.
+Mở console bằng `miner` hoặc xem `/var/log/miner/custom/liteminer.log`; các tham số tạo từ Flight Sheet nằm trong `/hive/miners/custom/liteminer/liteminer.args`. Nguyên nhân thường gặp: Pool URL thuộc pool của coin khác (với pool đã biết, LiteMiner lấy coin từ địa chỉ); pool từ chối đăng nhập (kiểm tra ví hoặc tên đăng nhập `krx...`; đăng nhập bằng email cần `%WAL%/%WORKER_NAME%`); rig hết bộ nhớ (mỗi GPU cần khoảng 200 MB); bản cài hỏng sau lần tải thất bại (`/hive/miners/custom/custom-get <Installation URL> -f`); image HiveOS cũ (`hive-replace -s -y`). Pool hiển thị thống kê sau 15-20 phút kể từ khi bắt đầu; hashrate xuất hiện trước trên bảng điều khiển Hive và trong console `miner`. "Its mining kernel failed the startup check": hãy đặt lại hồ sơ ép xung (hồ sơ chỉnh cho thuật toán khác thường tính sai ở đây). Card chậm có thể mất 30 phút trở lên mới có một share (Pearl trên GTX 10 / P104-100): đừng đặt khởi động lại "không có share" của watchdog ngắn hơn mức đó. Card nóng sẽ chậm lại từ 85 C và tạm dừng ở 90 C, nên bảng điều khiển hiển thị thấp hơn hoặc 0: hãy để autofan của Hive làm mát card, hoặc thêm `--thermal off` vào Extra config nếu điều khiển quạt và nhiệt độ tới hạn của Hive đã bảo vệ rig.
+</details>
+
+<details>
+<summary><b>Cập nhật như thế nào?</b></summary>
+
+Trước tiên hãy thoát bản đang chạy: nhấp chuột phải vào biểu tượng LiteMiner cạnh đồng hồ và chọn *Thoát*, hoặc nhấn Ctrl+C trong terminal. Sau đó tải phiên bản mới và chạy. Ứng dụng lưu thiết lập trong thư mục người dùng của bạn nên không cần nhập lại gì. Nếu bạn đào bằng tập lệnh khởi động, hãy chép ví và các thiết lập khác từ tệp `start_LiteMiner_*` cũ sang tệp mới trước khi thay thế. Gói Linux: cài gói mới đè lên gói cũ.
 </details>
 
 <details>
 <summary><b>Game bị giật khi đang đào</b></summary>
 
-Chọn chế độ *Tự động* trong ứng dụng (`--background` trong dòng lệnh): nó nhường GPU cho game và tạm dừng khi game cần toàn bộ card. Chế độ *Chỉ khi máy tính không được dùng* (`--idle-only`) chỉ đào khi bạn không ngồi trước máy.
+Chọn chế độ *Tự động* trong ứng dụng (`--background` trong dòng lệnh): nó nhường GPU cho game và tạm dừng khi game cần toàn bộ card. Chế độ *Chỉ khi máy tính không được dùng* (`--idle-only`) chỉ đào khi bạn không ngồi trước máy. Trên card AMD chạy Linux, chế độ *Tự động* chưa hoạt động: hãy dùng `--idle-only`.
 </details>
 
 ## Hỗ trợ
