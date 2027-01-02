@@ -12,7 +12,7 @@
 <a href="#ekran-kartları-ve-hash-hızı"><img alt="GPUs" src="https://img.shields.io/badge/GPU-NVIDIA%20%7C%20AMD-76b900?logo=nvidia&logoColor=white"></a>
 <a href="#coinler-algoritmalar-ve-geliştirici-payı"><img alt="Coins" src="https://img.shields.io/badge/coins-PRL%20%7C%20QTC%20%7C%20Z0%20%7C%20qhash%20%7C%20NOID%20%7C%20TRAI%20%7C%20XMR-e8a33d"></a>
 <a href="#coinler-algoritmalar-ve-geliştirici-payı"><img alt="Dev fee" src="https://img.shields.io/badge/dev%20fee-2%25-555555"></a>
-<a href="https://www.virustotal.com/gui/file/ad3ca983d3d5ecca1f5dbb04d5418526006c58143113fff3db8adce4364b6ac3"><img alt="VirusTotal" src="https://img.shields.io/badge/VirusTotal-report-394eff?logo=virustotal&logoColor=white"></a>
+<a href="https://www.virustotal.com/gui/file/51351852ba2284bca8ac93914f3e863336e803f818b31611a40b391550781d8f"><img alt="VirusTotal" src="https://img.shields.io/badge/VirusTotal-report-394eff?logo=virustotal&logoColor=white"></a>
 <a href="#destek"><img alt="Support" src="https://img.shields.io/badge/support-lmsupp%40proton.me-6d4aff?logo=protonmail&logoColor=white"></a>
 <a href="https://t.me/liteminergpu"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-%40liteminergpu-26A5E4?logo=telegram&logoColor=white"></a>
 <a href="https://discord.com/users/1572214196995624980"><img alt="Discord" src="https://img.shields.io/badge/Discord-liteminer.support-5865F2?logo=discord&logoColor=white"></a>
@@ -77,11 +77,11 @@ Ve hiç düşünmeniz gerekmeyecek birkaç şey:
 
 ### Windows
 
-1. [En son sürümü indirin](https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/LiteMiner-1.0.0-windows-x64-portable.zip) (`LiteMiner-1.0.0-windows-x64-portable.zip`).
+1. [En son sürümü indirin](https://github.com/liteminergpu/liteminer/releases/download/v1.0.1/LiteMiner-1.0.1-windows-x64-portable.zip) (`LiteMiner-1.0.1-windows-x64-portable.zip`).
 2. Arşivi herhangi bir klasöre çıkarın.
 3. **`LiteMiner-GUI.exe`** dosyasını başlatın. Gerisinde kurulum yardımcısı size yol gösterir.
 
-Ya da yalnızca [`LiteMiner-GUI.exe`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/LiteMiner-GUI.exe) dosyasını indirin: aynı masaüstü uygulaması tek dosyada, arşivden çıkarmadan çalışır.
+Ya da yalnızca [`LiteMiner-GUI.exe`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.1/LiteMiner-GUI.exe) dosyasını indirin: aynı masaüstü uygulaması tek dosyada, arşivden çıkarmadan çalışır.
 
 Terminali mi tercih ediyorsunuz? Cüzdanınızı (başka bir havuz kullanıyorsanız havuzu da) `start_LiteMiner_pearl.bat` veya `start_LiteMiner_quantus.bat` dosyasının başına yazıp çalıştırın. Bu dosyalar *Boost* modunda başlar ve Windows yönetici izni ister; dosyanın başında `OC=off` yazarsanız kartın ayarları olduğu gibi kalır. Ya da madenciyi doğrudan başlatın:
 
@@ -93,7 +93,7 @@ LiteMiner.exe -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLE
 Ya da tek bir PowerShell komutuyla indirin, açın ve başlatın:
 
 ```powershell
-irm https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/LiteMiner-1.0.0-windows-x64-portable.zip -OutFile LiteMiner.zip; Expand-Archive LiteMiner.zip .; .\LiteMiner-1.0.0-windows-x64\LiteMiner-GUI.exe
+irm https://github.com/liteminergpu/liteminer/releases/download/v1.0.1/LiteMiner-1.0.1-windows-x64-portable.zip -OutFile LiteMiner.zip; Expand-Archive LiteMiner.zip .; .\LiteMiner-1.0.1-windows-x64\LiteMiner-GUI.exe
 ```
 
 Gereksinimler: Windows 10 veya 11 (x64) ve güncel bir ekran kartı sürücüsü. Masaüstü uygulaması Windows 10 sürüm 1809 veya üstünü gerektirir; terminal madencisi (`LiteMiner.exe` ve `.bat` dosyaları) her Windows 10 x64 üzerinde çalışır.
@@ -108,13 +108,13 @@ En hızlı yol: tek bir komut indirir, açar ve kazmaya başlar. `YOUR_WALLET` y
 Pearl:
 
 ```bash
-curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/LiteMiner-1.0.0-linux-x64-portable.tar.gz | tar -xz && cd LiteMiner-1.0.0-linux-x64 && ./LiteMiner -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
+curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v1.0.1/LiteMiner-1.0.1-linux-x64-portable.tar.gz | tar -xz && cd LiteMiner-1.0.1-linux-x64 && ./LiteMiner -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
 ```
 
 Quantus:
 
 ```bash
-curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/LiteMiner-1.0.0-linux-x64-portable.tar.gz | tar -xz && cd LiteMiner-1.0.0-linux-x64 && ./LiteMiner -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLET -w rig1
+curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v1.0.1/LiteMiner-1.0.1-linux-x64-portable.tar.gz | tar -xz && cd LiteMiner-1.0.1-linux-x64 && ./LiteMiner -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLET -w rig1
 ```
 
 Aynı klasörde masaüstü uygulaması da bulunur: `./LiteMiner-GUI`.
@@ -123,20 +123,20 @@ Farklı dağıtımlar için paketler:
 
 ```bash
 # Debian, Ubuntu, Linux Mint, Pop!_OS
-wget https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/liteminer_1.0.0_amd64.deb https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/liteminer-gui_1.0.0_amd64.deb
-sudo apt install ./liteminer_1.0.0_amd64.deb ./liteminer-gui_1.0.0_amd64.deb
+wget https://github.com/liteminergpu/liteminer/releases/download/v1.0.1/liteminer_1.0.1_amd64.deb https://github.com/liteminergpu/liteminer/releases/download/v1.0.1/liteminer-gui_1.0.1_amd64.deb
+sudo apt install ./liteminer_1.0.1_amd64.deb ./liteminer-gui_1.0.1_amd64.deb
 ```
 
 ```bash
 # Fedora, RHEL, AlmaLinux, Rocky Linux (openSUSE: sudo zypper install ...)
-sudo dnf install https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/liteminer-1.0.0-1.x86_64.rpm https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/liteminer-gui-1.0.0-1.x86_64.rpm
+sudo dnf install https://github.com/liteminergpu/liteminer/releases/download/v1.0.1/liteminer-1.0.1-1.x86_64.rpm https://github.com/liteminergpu/liteminer/releases/download/v1.0.1/liteminer-gui-1.0.1-1.x86_64.rpm
 ```
 
 ```bash
 # Flatpak
-wget https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/LiteMiner-1.0.0.flatpak
+wget https://github.com/liteminergpu/liteminer/releases/download/v1.0.1/LiteMiner-1.0.1.flatpak
 flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
-flatpak install --user ./LiteMiner-1.0.0.flatpak
+flatpak install --user ./LiteMiner-1.0.1.flatpak
 flatpak run org.liteminer.LiteMiner
 ```
 
@@ -155,7 +155,7 @@ Bir Flight Sheet oluşturun: **Coin**: coin'iniz, **Wallet**: cüzdanınız, **P
 | Alan | Değer |
 |---|---|
 | Miner name | `liteminer` (URL'den otomatik doldurulur) |
-| Installation URL | `https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/liteminer-1.0.0.tar.gz` |
+| Installation URL | `https://github.com/liteminergpu/liteminer/releases/download/v1.0.1/liteminer-1.0.1.tar.gz` |
 | Hash algorithm | `pearlhash`, `quantus`, `z0`, `qubitcoin`, `parano1d` veya `tenrai` |
 | Wallet and worker template | `%WAL%.%WORKER_NAME%` veya `%WAL%/%WORKER_NAME%` |
 | Pool URL | `stratum+ssl://prl.kryptex.network:8048` (Pearl) veya `stratum+ssl://qtc.kryptex.network:8049` (Quantus) |
@@ -170,38 +170,38 @@ Docker için NVIDIA sürücüsü ve [NVIDIA Container Toolkit](https://docs.nvid
 
 ```bash
 docker run -d --name liteminer --gpus all --restart unless-stopped -v liteminer-data:/data \
-  liteminer/liteminer:1.0.0 -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
+  liteminer/liteminer:1.0.1 -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
 docker logs -f liteminer
 ```
 
 Konteyner, seçenekler yerine `LITEMINER_ALGORITHM`, `LITEMINER_POOL`, `LITEMINER_WALLET`, `LITEMINER_WORKER`, `LITEMINER_PASSWORD` ve `LITEMINER_DEVICES` ortam değişkenlerini de kabul eder. `/data` birimini koruyun: günlükler ve her GPU'nun ayar sonuçları oradadır, bu sayede yeniden başlatmadan sonra ayarlama tekrarlanmaz. `docker stop -t 60 liteminer`, her GPU'nun mevcut işini bitirmesini sağlar.
 
-Bir GPU bulutunda `liteminer/liteminer:1.0.0` imajını seçin ve şablonun ortam değişkenlerinde `LITEMINER_ALGORITHM`, `LITEMINER_POOL` ve `LITEMINER_WALLET` değerlerini ayarlayın. Ya da CUDA içeren herhangi bir Ubuntu imajını (örneğin `nvidia/cuda:12.4.1-base-ubuntu22.04`) seçip başlangıç betiği (on-start script) olarak şunu kullanın:
+Bir GPU bulutunda `liteminer/liteminer:1.0.1` imajını seçin ve şablonun ortam değişkenlerinde `LITEMINER_ALGORITHM`, `LITEMINER_POOL` ve `LITEMINER_WALLET` değerlerini ayarlayın. Ya da CUDA içeren herhangi bir Ubuntu imajını (örneğin `nvidia/cuda:12.4.1-base-ubuntu22.04`) seçip başlangıç betiği (on-start script) olarak şunu kullanın:
 
 ```bash
 apt-get update && apt-get install -y --no-install-recommends ca-certificates curl
-curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/LiteMiner-1.0.0-linux-x64-portable.tar.gz | tar -xz -C /opt
-cd /opt/LiteMiner-1.0.0-linux-x64 && nohup ./LiteMiner -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLET -w cloud1 > /var/log/liteminer.log 2>&1 &
+curl -fsSL https://github.com/liteminergpu/liteminer/releases/download/v1.0.1/LiteMiner-1.0.1-linux-x64-portable.tar.gz | tar -xz -C /opt
+cd /opt/LiteMiner-1.0.1-linux-x64 && nohup ./LiteMiner -a quantus -o stratum+ssl://qtc.kryptex.network:8049 -u YOUR_WALLET -w cloud1 > /var/log/liteminer.log 2>&1 &
 ```
 
 Örnekteki tüm ekran kartları kazar. Günlüğü `tail -f /var/log/liteminer.log` ile izleyin. Kiralık sunucular çoğu zaman bilerek sıcak çalışır: sıcaklıkları sağlayıcı yönetiyorsa `--thermal off` bu işi ona bırakır.
 
 ## İndirmeler ve sağlama toplamları
 
-1.0.0 sürümünün tüm dosyaları [sürümler sayfasında](https://github.com/liteminergpu/liteminer/releases/latest). İndirdiğiniz dosyayı `SHA256SUMS.txt` ile karşılaştırmak için Windows'ta `certutil -hashfile DOSYA SHA256`, Linux'ta `sha256sum -c --ignore-missing SHA256SUMS.txt` komutunu çalıştırın.
+1.0.1 sürümünün tüm dosyaları [sürümler sayfasında](https://github.com/liteminergpu/liteminer/releases/latest). İndirdiğiniz dosyayı `SHA256SUMS.txt` ile karşılaştırmak için Windows'ta `certutil -hashfile DOSYA SHA256`, Linux'ta `sha256sum -c --ignore-missing SHA256SUMS.txt` komutunu çalıştırın.
 
 | Platform | Dosya | Boyut | SHA-256 | Tarama |
 |---|---|---:|---|---|
-| Windows x64 (taşınabilir) | [`LiteMiner-1.0.0-windows-x64-portable.zip`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/LiteMiner-1.0.0-windows-x64-portable.zip) | 137.4 MB | <sub>`ad3ca983d3d5ecca1f5dbb04d5418526006c58143113fff3db8adce4364b6ac3`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/ad3ca983d3d5ecca1f5dbb04d5418526006c58143113fff3db8adce4364b6ac3) |
-| Windows x64 (yalnızca masaüstü uygulaması) | [`LiteMiner-GUI.exe`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/LiteMiner-GUI.exe) | 153.0 MB | <sub>`b2cc7498ffa8fcb04994646e7747d2319b0105b6ac9c1200732585e3f7f4cca0`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/b2cc7498ffa8fcb04994646e7747d2319b0105b6ac9c1200732585e3f7f4cca0) |
-| Linux x64 | [`LiteMiner-1.0.0-linux-x64-portable.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/LiteMiner-1.0.0-linux-x64-portable.tar.gz) | 133.1 MB | <sub>`7ea3b9ab30d4932f54b9382bcd72df2ede3054bedd3f406626000e58cc73eb5c`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/7ea3b9ab30d4932f54b9382bcd72df2ede3054bedd3f406626000e58cc73eb5c) |
-| HiveOS | [`liteminer-1.0.0.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/liteminer-1.0.0.tar.gz) | 41.3 MB | <sub>`d302482836a3f83adfb39e54c40a8ba8f30fd31951d69914043c8c4bdc52ad3c`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/d302482836a3f83adfb39e54c40a8ba8f30fd31951d69914043c8c4bdc52ad3c) |
-| Docker (derleme bağlamı) | [`LiteMiner-1.0.0-docker.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/LiteMiner-1.0.0-docker.tar.gz) | 41.3 MB | <sub>`b2f76d4f2d634a046578ea97f9dd0f1548b026f77f41029dfaafb1cc4500d918`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/b2f76d4f2d634a046578ea97f9dd0f1548b026f77f41029dfaafb1cc4500d918) |
-| Debian / Ubuntu (terminal madencisi) | [`liteminer_1.0.0_amd64.deb`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/liteminer_1.0.0_amd64.deb) | 41.5 MB | <sub>`fbc3fd3096cd48aa1831ef77203bed67662eeef28f92cdaba91b570921cb674a`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/fbc3fd3096cd48aa1831ef77203bed67662eeef28f92cdaba91b570921cb674a) |
-| Debian / Ubuntu (masaüstü uygulaması) | [`liteminer-gui_1.0.0_amd64.deb`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/liteminer-gui_1.0.0_amd64.deb) | 50.5 MB | <sub>`4177a1e7eb3d6fd16d5fd8469bda0e62f3bcefe3e511c3a7439a075d873e40d3`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/4177a1e7eb3d6fd16d5fd8469bda0e62f3bcefe3e511c3a7439a075d873e40d3) |
-| Fedora / RHEL / openSUSE (terminal madencisi) | [`liteminer-1.0.0-1.x86_64.rpm`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/liteminer-1.0.0-1.x86_64.rpm) | 34.7 MB | <sub>`ff45602bde357c2f6fd6f7201fd383759fcbbf764e74621f28f306302f129c29`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/ff45602bde357c2f6fd6f7201fd383759fcbbf764e74621f28f306302f129c29) |
-| Fedora / RHEL / openSUSE (masaüstü uygulaması) | [`liteminer-gui-1.0.0-1.x86_64.rpm`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/liteminer-gui-1.0.0-1.x86_64.rpm) | 34.6 MB | <sub>`2c2892b004d336809787d29b32185ef3e3a985c2d7bf54435832a44d0ea52c1f`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/2c2892b004d336809787d29b32185ef3e3a985c2d7bf54435832a44d0ea52c1f) |
-| Flatpak (her dağıtım) | [`LiteMiner-1.0.0.flatpak`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.0/LiteMiner-1.0.0.flatpak) | 69.2 MB | <sub>`a4218a0fdda53ca3f3d719d523ffcfd6519cbe1f2fc1a708b6e9203113175c41`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/a4218a0fdda53ca3f3d719d523ffcfd6519cbe1f2fc1a708b6e9203113175c41) |
+| Windows x64 (taşınabilir) | [`LiteMiner-1.0.1-windows-x64-portable.zip`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.1/LiteMiner-1.0.1-windows-x64-portable.zip) | 137.8 MB | <sub>`51351852ba2284bca8ac93914f3e863336e803f818b31611a40b391550781d8f`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/51351852ba2284bca8ac93914f3e863336e803f818b31611a40b391550781d8f) |
+| Windows x64 (yalnızca masaüstü uygulaması) | [`LiteMiner-GUI.exe`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.1/LiteMiner-GUI.exe) | 152.9 MB | <sub>`08e13b9411a4f7176e2d3798488618c0cf6590dfdd724eac0b5c833b7b31b76c`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/08e13b9411a4f7176e2d3798488618c0cf6590dfdd724eac0b5c833b7b31b76c) |
+| Linux x64 | [`LiteMiner-1.0.1-linux-x64-portable.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.1/LiteMiner-1.0.1-linux-x64-portable.tar.gz) | 133.6 MB | <sub>`5a5e1d974837d97f4a2a8904c2c54ac28622c2f941f73da5afc78e5bf9532f1c`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/5a5e1d974837d97f4a2a8904c2c54ac28622c2f941f73da5afc78e5bf9532f1c) |
+| HiveOS | [`liteminer-1.0.1.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.1/liteminer-1.0.1.tar.gz) | 41.6 MB | <sub>`183766b5482c8e4fcb7a4dea521beac703a6780691fe2ceaca8528c21a0977fe`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/183766b5482c8e4fcb7a4dea521beac703a6780691fe2ceaca8528c21a0977fe) |
+| Docker (derleme bağlamı) | [`LiteMiner-1.0.1-docker.tar.gz`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.1/LiteMiner-1.0.1-docker.tar.gz) | 41.6 MB | <sub>`6508b79d13b743d5b9cc7554b4f88b661dc707e6db3716c0656e00792248e8f7`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/6508b79d13b743d5b9cc7554b4f88b661dc707e6db3716c0656e00792248e8f7) |
+| Debian / Ubuntu (terminal madencisi) | [`liteminer_1.0.1_amd64.deb`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.1/liteminer_1.0.1_amd64.deb) | 41.7 MB | <sub>`9f77905d856a70c3194ff069410c5b0273c582ca6b9b7d91bafc2216be77654f`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/9f77905d856a70c3194ff069410c5b0273c582ca6b9b7d91bafc2216be77654f) |
+| Debian / Ubuntu (masaüstü uygulaması) | [`liteminer-gui_1.0.1_amd64.deb`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.1/liteminer-gui_1.0.1_amd64.deb) | 50.5 MB | <sub>`5fe506a3491ba01dc5926d66e8d7455ea5f7767c2396d0c3a4d1fab726a62487`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/5fe506a3491ba01dc5926d66e8d7455ea5f7767c2396d0c3a4d1fab726a62487) |
+| Fedora / RHEL / openSUSE (terminal madencisi) | [`liteminer-1.0.1-1.x86_64.rpm`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.1/liteminer-1.0.1-1.x86_64.rpm) | 34.8 MB | <sub>`5608e64c48a61bc4a480b51eaebe516e3bb2e1f76d933fe1ee97c53b13f16ef4`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/5608e64c48a61bc4a480b51eaebe516e3bb2e1f76d933fe1ee97c53b13f16ef4) |
+| Fedora / RHEL / openSUSE (masaüstü uygulaması) | [`liteminer-gui-1.0.1-1.x86_64.rpm`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.1/liteminer-gui-1.0.1-1.x86_64.rpm) | 34.2 MB | <sub>`6b210e7279f8115c3db4d17d23868671545c23a6de4b3bb328d0735299b8adb4`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/6b210e7279f8115c3db4d17d23868671545c23a6de4b3bb328d0735299b8adb4) |
+| Flatpak (her dağıtım) | [`LiteMiner-1.0.1.flatpak`](https://github.com/liteminergpu/liteminer/releases/download/v1.0.1/LiteMiner-1.0.1.flatpak) | 69.4 MB | <sub>`478b5eb5f711ffe644902546b6ff872d26d5aa6fe90802e41e0059aa6cbdc6c1`</sub> | [VirusTotal](https://www.virustotal.com/gui/file/478b5eb5f711ffe644902546b6ff872d26d5aa6fe90802e41e0059aa6cbdc6c1) |
 
 > [!IMPORTANT]
 > Antivirüs programları neredeyse her madenciyi "istenmeyebilecek program" veya "coin madencisi" olarak işaretler. Bu belirli bir tehdit değil, bir kategoridir; bu yüzden VirusTotal raporlarının bağlantıları yukarıda açıkça verilmiştir. LiteMiner'ı yalnızca bu sayfadan indirin ve sağlama toplamını karşılaştırın. Windows Defender dosyayı silerse LiteMiner klasörünü onun dışlamalarına ekleyin. Windows 11 Akıllı Uygulama Denetimi (Smart App Control) açıksa yayımcı imzası olmayan programları, LiteMiner dahil, engeller ve "Yine de çalıştır" düğmesi sunmaz; bu durumda LiteMiner yalnızca bu özellik kapalıyken çalışır (Windows Güvenliği → Uygulama ve tarayıcı denetimi).
@@ -370,7 +370,7 @@ curl -s http://127.0.0.1:4280/api/v1/summary
 ```
 
 ```json
-{"api_version":1,"product":"LiteMiner","version":"1.0.0","algorithm":"quantus","uptime_seconds":180.4,
+{"api_version":1,"product":"LiteMiner","version":"1.0.1","algorithm":"quantus","uptime_seconds":180.4,
  "health":"ok","devices":1,"device_states":{"mining":1},"rate":518.6,"unit":"MH/s","rate_window_seconds":60,
  "shares":{"accepted":2,"rejected":0,"submitted":2,"lost_unacknowledged":0,"discarded_stale":0,"verification_rejected":0,"pending":0},
  "max_temperature_c":64,"power_w":196.0,"pools":["qtc.kryptex.network:8049"]}
@@ -382,11 +382,11 @@ API yalnızca geri döngü arayüzünde dinler (`--api-bind`; `127.0.0.1`, `::1`
 
 **HiveOS**, standart özel madenci istatistikleri üzerinden her GPU'nun hash hızını alır (PCI veri yoluyla eşleştirilir); sıcaklıkları ve fanları Hive kendisi okur.
 
-**Anonim telemetri.** LiteMiner yaklaşık günde bir kez, ayrıca bir sürücü hatasından sonra veya `--oc` ayarları bulduğunda küçük bir rapor (en fazla 32 KB) gönderir: ekran kartı modelleri, hashrate, frekanslar, güç, sıcaklıklar, sürücü ve sistem sürümleri, işlemci modeli (madencilik yapıyorsa), bilgisayarın Uzak Masaüstü ile mi kullanıldığı ve pille mi çalıştığı, hata kodları ve 30 günde bir değişen rastgele bir kimlik. Raporda cüzdan, havuz, worker veya bilgisayar adı, dosya yolu ve seri numarası hiçbir zaman bulunmaz. Sunucu IP adreslerini saklamaz: istekleri yalnızca ay sonunda silinen bir hash ile sayar. Son rapor `anonymous-telemetry-last.json` (`%LOCALAPPDATA%\LiteMiner`, Linux: `~/.cache/LiteMiner`) dosyasında kalır ve okunabilir. Telemetriyi `--no-anonymous-telemetry` ile veya uygulamada Ayarlar, Gelişmiş bölümünden kapatabilirsiniz. Bir havuz proxy veya DoH kullanıyorsa hiçbir şey gönderilmez.
+**Anonim telemetri.** LiteMiner yaklaşık günde bir kez, ayrıca bir sürücü hatasından sonra veya `--oc` ayarları bulduğunda küçük bir rapor (en fazla 32 KB) gönderir: ekran kartı modelleri, hashrate, frekanslar, güç, sıcaklıklar, her kartın ne kadar süre madencilik yaptığı, duraklatıldığı veya GPU'yu diğer programlarla paylaştığı, sürücü ve sistem sürümleri, işlemci modeli (madencilik yapıyorsa), bilgisayarın Uzak Masaüstü ile mi kullanıldığı ve pille mi çalıştığı, hata kodları ve 30 günde bir değişen rastgele bir kimlik. Raporda cüzdan, havuz, worker veya bilgisayar adı, dosya yolu ve seri numarası hiçbir zaman bulunmaz. Sunucu IP adreslerini saklamaz: istekleri yalnızca ay sonunda silinen bir hash ile sayar. Son rapor `anonymous-telemetry-last.json` (`%LOCALAPPDATA%\LiteMiner`, Linux: `~/.cache/LiteMiner`) dosyasında kalır ve okunabilir. Telemetriyi `--no-anonymous-telemetry` ile veya uygulamada Ayarlar, Gelişmiş bölümünden kapatabilirsiniz. Bir havuz proxy veya DoH kullanıyorsa hiçbir şey gönderilmez.
 
 ## Ekran kartları ve hash hızı
 
-LiteMiner 1.0.0 ve son derlemelerinin 70 GPU modelindeki gerçek sonuçları. `?` işareti, o kombinasyonu henüz ölçmediğimiz anlamına gelir, çalışmadığı anlamına gelmez.
+LiteMiner 1.0.1 ve son derlemelerinin 70 GPU modelindeki gerçek sonuçları. `?` işareti, o kombinasyonu henüz ölçmediğimiz anlamına gelir, çalışmadığı anlamına gelmez.
 
 #### GeForce ve TITAN
 
